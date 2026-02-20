@@ -1,0 +1,439 @@
+{
+  "chapter_number": 2,
+  "chapter_title": "Sankhya Yoga",
+  "shlokas":
+  [
+    {
+      "shloka_number": 1,
+      "sanskrit": "संजय उवाच । तं तथा कृपयाविष्टमश्रुपूर्णाकुलेक्षणम् । विषीदन्तमिदं वाक्यमुवाच मधुसूदनः ॥",
+      "transliteration": "sanjaya uvacha tam tatha kripayavishtam ashrupurnakulekshanam vishidantam idam vakyam uvacha madhusudanah",
+      "explanation": "Sanjaya said: Seeing Arjuna overwhelmed with compassion and grief, his eyes full of tears, Lord Krishna spoke the following words."
+    },
+    {
+      "shloka_number": 2,
+      "sanskrit": "श्रीभगवानुवाच । कुतस्त्वा कश्मलमिदं विषमे समुपस्थितम् । अनार्यजुष्टमस्वर्ग्यमकीर्तिकरमर्जुन ॥",
+      "transliteration": "shri bhagavan uvacha kutas tva kashmalam idam vishame samupasthitam anarya jushtam asvargyam akirtikaram arjuna",
+      "explanation": "The Supreme Lord said: My dear Arjuna, how has this impurity come upon you in this hour of crisis? It is unworthy of a noble person and does not lead to heaven but to disgrace."
+    },
+    {
+      "shloka_number": 3,
+      "sanskrit": "क्लैब्यं मा स्म गमः पार्थ नैतत्त्वय्युपपद्यते । क्षुद्रं हृदयदौर्बल्यं त्यक्त्वोत्तिष्ठ परंतप ॥",
+      "transliteration": "klaibyam ma sma gamah partha naitat tvayy upapadyate kshudram hridaya daurbalyam tyaktvottishtha parantapa",
+      "explanation": "Do not yield to weakness, O Partha. This does not befit you. Cast off this petty faint-heartedness and arise, O conqueror of enemies."
+    },
+    {
+      "shloka_number": 4,
+      "sanskrit": "अर्जुन उवाच । कथं भीष्ममहं संख्ये द्रोणं च मधुसूदन । इषुभिः प्रतियोत्स्यामि पूजार्हावरिसूदन ॥",
+      "transliteration": "arjuna uvacha katham bhishmam aham sankhye dronam cha madhusudana ishubhih pratiyotsyami pujarhav ari sudana",
+      "explanation": "Arjuna said: O Madhusudana, how shall I fight with arrows against Bhishma and Drona in battle? They are worthy of my worship."
+    },
+    {
+      "shloka_number": 5,
+      "sanskrit": "गुरूनहत्वा हि महानुभावान् श्रेयो भोक्तुं भैक्ष्यमपीह लोके । हत्वार्थकामांस्तु गुरूनिहैव भुञ्जीय भोगान् रुधिरप्रदिग्धान् ॥",
+      "transliteration": "gurun ahatva hi mahanubhavan shreyo bhoktum bhaikshyam apiha loke hatvartha kamams tu gurun ihaiva bhunjiy bhogan rudhira pradigdhan",
+      "explanation": "It is better to live in this world by begging than to kill great teachers. If I kill them, whatever wealth and pleasures I enjoy will be stained with blood."
+    },
+    {
+      "shloka_number": 6,
+      "sanskrit": "न चैतद्विद्मः कतरन्नो गरीयो यद्वा जयेम यदि वा नो जयेयुः । यानेव हत्वा न जिजीविषामस्तेऽवस्थिताः प्रमुखे धार्तराष्ट्राः ॥",
+      "transliteration": "na chaitad vidmah kataran no gariyo yad va jayema yadi va no jayeyuh yan eva hatva na jijivishamas te avasthitah pramukhe dhartarashtrah",
+      "explanation": "Nor do we know which is better — that we conquer them or they conquer us. The sons of Dhritarashtra stand before us, and after killing them, we would not wish to live."
+    },
+    {
+      "shloka_number": 7,
+      "sanskrit": "कार्पण्यदोषोपहतस्वभावः पृच्छामि त्वां धर्मसम्मूढचेताः । यच्छ्रेयः स्यान्निश्चितं ब्रूहि तन्मे शिष्यस्तेऽहं शाधि मां त्वां प्रपन्नम् ॥",
+      "transliteration": "karpanya doshopahata svabhavah prichchhami tvam dharma sammudha chetah yach chreyah syan nishchitam bruhi tan me shishyaste aham shadhi mam tvam prapannam",
+      "explanation": "My nature is overcome by weakness and confusion about my duty. I ask You: tell me clearly what is best for me. I am Your disciple; instruct me."
+    },
+    {
+      "shloka_number": 8,
+      "sanskrit": "न हि प्रपश्यामि ममापनुद्याद्यच्छोकमुच्छोषणमिन्द्रियाणाम् । अवाप्य भूमावसपत्नमृद्धं राज्यं सुराणामपि चाधिपत्यम् ॥",
+      "transliteration": "na hi prapashyami mamapanudyad yac chokam ucchoshanam indriyanam avapya bhumav asapatnam riddham rajyam suranam api chadhipatyam",
+      "explanation": "I do not see how this sorrow that dries up my senses would be removed, even if I were to gain unrivaled kingdom on earth or sovereignty over the gods."
+    },
+    {
+      "shloka_number": 9,
+      "sanskrit": "संजय उवाच । एवमुक्त्वा हृषीकेशं गुडाकेशः परंतप । न योत्स्य इति गोविन्दमुक्त्वा तूष्णीं बभूव ह ॥",
+      "transliteration": "sanjaya uvacha evam uktva hrishikesham gudakeshah parantapa na yotsya iti govindam uktva tushnim babhuva ha",
+      "explanation": "Sanjaya said: Having spoken thus to Hrishikesha, Arjuna declared, 'I will not fight,' and fell silent."
+    },
+    {
+      "shloka_number": 10,
+      "sanskrit": "तमुवाच हृषीकेशः प्रहसन्निव भारत । सेनयोरुभयोर्मध्ये विषीदन्तमिदं वचः ॥",
+      "transliteration": "tam uvacha hrishikesha prahasann iva bharata senayor ubhayor madhye vishidantam idam vachah",
+      "explanation": "O Bharata, Lord Krishna, smiling, spoke these words to the grieving Arjuna standing between the two armies."
+    },
+    {
+      "shloka_number": 11,
+      "sanskrit": "श्रीभगवानुवाच । अशोच्यानन्वशोचस्त्वं प्रज्ञावादांश्च भाषसे । गतासूनगतासूंश्च नानुशोचन्ति पण्डिताः ॥",
+      "transliteration": "shri bhagavan uvacha ashochyan anvashochas tvam prajnavadams cha bhasase gatasun agatasumsh cha nanushochanti panditah",
+      "explanation": "The Lord said: You grieve for those who should not be grieved for, yet you speak words of wisdom. The wise do not mourn for the living or the dead."
+    },
+    {
+      "shloka_number": 12,
+      "sanskrit": "न त्वेवाहं जातु नासं न त्वं नेमे जनाधिपाः । न चैव न भविष्यामः सर्वे वयमतः परम् ॥",
+      "transliteration": "na tvevaham jatu nasam na tvam neme janadhipah na chaiva na bhavishyamah sarve vayam atah param",
+      "explanation": "Never was there a time when I did not exist, nor you, nor all these kings; nor will any of us cease to exist in the future."
+    },
+    {
+      "shloka_number": 13,
+      "sanskrit": "देहिनोऽस्मिन्यथा देहे कौमारं यौवनं जरा । तथा देहान्तरप्राप्तिर्धीरस्तत्र न मुह्यति ॥",
+      "transliteration": "dehino smin yatha dehe kaumaram yauvanam jara tatha dehantara praptir dhiras tatra na muhyati",
+      "explanation": "Just as the embodied soul passes through childhood, youth, and old age in this body, so also it passes into another body at death. The wise are not deluded by this."
+    },
+    {
+      "shloka_number": 14,
+      "sanskrit": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः । आगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत ॥",
+      "transliteration": "matra sparshas tu kaunteya shitoshna sukha duhkha dah agamapayinonityas tans titikshasva bharata",
+      "explanation": "O son of Kunti, contact between the senses and objects gives rise to heat and cold, pleasure and pain. They come and go and are impermanent. Endure them patiently."
+    },
+    {
+      "shloka_number": 15,
+      "sanskrit": "यं हि न व्यथयन्त्येते पुरुषं पुरुषर्षभ । समदुःखसुखं धीरं सोऽमृतत्वाय कल्पते ॥",
+      "transliteration": "yam hi na vyathayanti ete purusham purusharshabha sama duhkha sukham dhiram so amritatvaya kalpate",
+      "explanation": "O best among men, the person who is not disturbed by happiness and distress and remains steady becomes eligible for liberation."
+    },
+    {
+      "shloka_number": 16,
+      "sanskrit": "नासतो विद्यते भावो नाभावो विद्यते सतः । उभयोरपि दृष्टोऽन्तस्त्वनयोस्तत्त्वदर्शिभिः ॥",
+      "transliteration": "nasato vidyate bhavo nabhavo vidyate satah ubhayor api drishto ntas tv anayos tattva darshibhih",
+      "explanation": "The unreal has no existence; the real never ceases to be. The truth about both has been realized by the seers of reality."
+    },
+    {
+      "shloka_number": 17,
+      "sanskrit": "अविनाशि तु तद्विद्धि येन सर्वमिदं ततम् । विनाशमव्ययस्यास्य न कश्चित्कर्तुमर्हति ॥",
+      "transliteration": "avinashi tu tad viddhi yena sarvam idam tatam vinasham avyayasyasya na kashchit kartum arhati",
+      "explanation": "Know that to be indestructible by which all this is pervaded. No one can destroy the imperishable soul."
+    },
+    {
+      "shloka_number": 18,
+      "sanskrit": "अन्तवन्त इमे देहा नित्यस्योक्ताः शरीरिणः । अनाशिनोऽप्रमेयस्य तस्माद्युध्यस्व भारत ॥",
+      "transliteration": "antavanta ime deha nityasyoktah sharirinah anashino aprameyasya tasmad yudhyasva bharata",
+      "explanation": "These bodies are perishable, but the soul dwelling within is eternal and indestructible. Therefore, fight, O Bharata."
+    },
+    {
+      "shloka_number": 19,
+      "sanskrit": "य एनं वेत्ति हन्तारं यश्चैनं मन्यते हतम् । उभौ तौ न विजानीतो नायं हन्ति न हन्यते ॥",
+      "transliteration": "ya enam vetti hantaram yash chainam manyate hatam ubhau tau na vijanito nayam hanti na hanyate",
+      "explanation": "He who thinks the soul kills and he who thinks it is killed are both ignorant. The soul neither kills nor is killed."
+    },
+    {
+      "shloka_number": 20,
+      "sanskrit": "न जायते म्रियते वा कदाचिन्नायं भूत्वा भविता वा न भूयः । अजो नित्यः शाश्वतोऽयं पुराणो न हन्यते हन्यमाने शरीरे ॥",
+      "transliteration": "na jayate mriyate va kadachin nayam bhutva bhavita va na bhuyah ajo nityah shashvato yam purano na hanyate hanyamane sharire",
+      "explanation": "The soul is never born and never dies. It has not come into being, does not come into being, and will not come into being. It is unborn, eternal, everlasting, and ancient. It is not slain when the body is slain."
+    },
+    {
+      "shloka_number": 21,
+      "sanskrit": "वेदाविनाशिनं नित्यं य एनमजमव्ययम् । कथं स पुरुषः पार्थ कं घातयति हन्ति कम् ॥",
+      "transliteration": "veda vinashinam nityam ya enam ajam avyayam katham sa purushah partha kam ghatayati hanti kam",
+      "explanation": "O Partha, one who knows the soul to be indestructible, eternal, unborn, and immutable — how can such a person kill anyone or cause anyone to be killed?"
+    },
+    {
+      "shloka_number": 22,
+      "sanskrit": "वासांसि जीर्णानि यथा विहाय नवानि गृह्णाति नरोऽपराणि । तथा शरीराणि विहाय जीर्णान्यन्यानि संयाति नवानि देही ॥",
+      "transliteration": "vasamsi jirnani yatha vihaya navani grhnati naro parani tatha sharirani vihaya jirnany anyani samyati navani dehi",
+      "explanation": "Just as a person discards worn-out garments and puts on new ones, so the embodied soul discards old bodies and takes on new ones."
+    },
+    {
+      "shloka_number": 23,
+      "sanskrit": "नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः । न चैनं क्लेदयन्त्यापो न शोषयति मारुतः ॥",
+      "transliteration": "nainam chindanti shastrani nainam dahati pavakah na chainam kledayanti apo na shoshayati marutah",
+      "explanation": "Weapons cannot cut the soul, fire cannot burn it, water cannot wet it, and wind cannot dry it."
+    },
+    {
+      "shloka_number": 24,
+      "sanskrit": "अच्छेद्योऽयमदाह्योऽयमक्लेद्योऽशोष्य एव च । नित्यः सर्वगतः स्थाणुरचलोऽयं सनातनः ॥",
+      "transliteration": "achchhedyo yam adahyo yam akledyo shoshya eva cha nityah sarvagatah sthanur achalo yam sanatanah",
+      "explanation": "The soul is unbreakable, incombustible, insoluble, and cannot be dried. It is eternal, all-pervading, stable, immovable, and everlasting."
+    },
+    {
+      "shloka_number": 25,
+      "sanskrit": "अव्यक्तोऽयमचिन्त्योऽयमविकार्योऽयमुच्यते । तस्मादेवं विदित्वैनं नानुशोचितुमर्हसि ॥",
+      "transliteration": "avyakto yam achintyo yam avikaryo yam uchyate tasmad evam viditvainam nanushochitum arhasi",
+      "explanation": "The soul is said to be invisible, inconceivable, and unchangeable. Knowing this, you should not grieve."
+    },
+    {
+      "shloka_number": 26,
+      "sanskrit": "अथ चैनं नित्यजातं नित्यं वा मन्यसे मृतम् । तथापि त्वं महाबाहो नैवं शोचितुमर्हसि ॥",
+      "transliteration": "atha chainam nitya jatam nityam va manyase mritam tathapi tvam mahabaho naivam shochitum arhasi",
+      "explanation": "Even if you think the soul is constantly born and dies, still you should not grieve, O mighty-armed."
+    },
+    {
+      "shloka_number": 27,
+      "sanskrit": "जातस्य हि ध्रुवो मृत्युर्ध्रुवं जन्म मृतस्य च । तस्मादपरिहार्येऽर्थे न त्वं शोचितुमर्हसि ॥",
+      "transliteration": "jatasya hi dhruvo mrityur dhruvam janma mritasya cha tasmad apariharye arthe na tvam shochitum arhasi",
+      "explanation": "For one who is born, death is certain; and for one who has died, birth is certain. Therefore, you should not grieve over the inevitable."
+    },
+    {
+      "shloka_number": 28,
+      "sanskrit": "अव्यक्तादीनि भूतानि व्यक्तमध्यानि भारत । अव्यक्तनिधनान्येव तत्र का परिदेवना ॥",
+      "transliteration": "avyaktadini bhutani vyakta madhyani bharata avyakta nidhanany eva tatra ka paridevana",
+      "explanation": "All beings are unmanifest in their beginning, manifest in their intermediate state, and unmanifest again at death. Why then lament?"
+    },
+    {
+      "shloka_number": 29,
+      "sanskrit": "आश्चर्यवत्पश्यति कश्चिदेनमाश्चर्यवद्वदति तथैव चान्यः । आश्चर्यवच्चैनमन्यः शृणोति श्रुत्वाऽप्येनं वेद न चैव कश्चित् ॥",
+      "transliteration": "ashcharya vat pashyati kashchid enam ashcharya vad vadati tathaiva chanyah ashcharya vach chainam anyah shrinoti shrutvapy enam veda na chaiva kashchit",
+      "explanation": "Some behold the soul as a wonder, some speak of it as a wonder, some hear of it as a wonder, yet even after hearing, none truly understands it."
+    },
+    {
+      "shloka_number": 30,
+      "sanskrit": "देही नित्यमवध्योऽयं देहे सर्वस्य भारत । तस्मात्सर्वाणि भूतानि न त्वं शोचितुमर्हसि ॥",
+      "transliteration": "dehi nityam avadhyo yam dehe sarvasya bharata tasmat sarvani bhutani na tvam shochitum arhasi",
+      "explanation": "The soul dwelling in all bodies is eternal and cannot be slain. Therefore, you should not grieve for any living being."
+    },
+    {
+      "shloka_number": 31,
+      "sanskrit": "स्वधर्ममपि चावेक्ष्य न विकम्पितुमर्हसि । धर्म्याद्धि युद्धाच्छ्रेयोऽन्यत्क्षत्रियस्य न विद्यते ॥",
+      "transliteration": "svadharmam api ch avekshya na vikampitum arhasi dharmyad dhi yuddhach chreyo anyat kshatriyasya na vidyate",
+      "explanation": "Considering your own duty as a warrior, you should not waver. For a kshatriya, there is nothing more honorable than a righteous war."
+    },
+    {
+      "shloka_number": 32,
+      "sanskrit": "यदृच्छया चोपपन्नं स्वर्गद्वारमपावृतम् । सुखिनः क्षत्रियाः पार्थ लभन्ते युद्धमीदृशम् ॥",
+      "transliteration": "yadricchaya chopapannam svarga dvaram apavritam sukhinah kshatriyah partha labhante yuddham idrisham",
+      "explanation": "O Partha, happy are the warriors to whom such a war comes unsought, opening the gates of heaven."
+    },
+    {
+      "shloka_number": 33,
+      "sanskrit": "अथ चेत्त्वमिमं धर्म्यं संग्रामं न करिष्यसि । ततः स्वधर्मं कीर्तिं च हित्वा पापमवाप्स्यसि ॥",
+      "transliteration": "atha chet tvam imam dharmyam sangramam na karishyasi tatah svadharmam kirtim cha hitva papam avapsyasi",
+      "explanation": "But if you do not fight this righteous battle, you will abandon your duty and honor, and incur sin."
+    },
+    {
+      "shloka_number": 34,
+      "sanskrit": "अकीर्तिं चापि भूतानि कथयिष्यन्ति तेऽव्ययाम् । सम्भावितस्य चाकीर्तिर्मरणादतिरिच्यते ॥",
+      "transliteration": "akirtim chapi bhutani kathayishyanti te avyayam sambhavitasya chakirtir maranad atirichyate",
+      "explanation": "People will speak of your infamy forever. For a person of honor, dishonor is worse than death."
+    },
+    {
+      "shloka_number": 35,
+      "sanskrit": "भयाद्रणादुपरतं मंस्यन्ते त्वां महारथाः । येषां च त्वं बहुमतो भूत्वा यास्यसि लाघवम् ॥",
+      "transliteration": "bhayad ranad uparatam mamsyante tvam maharathah yesham cha tvam bahumato bhutva yasyasi laghavam",
+      "explanation": "The great warriors will think that you have withdrawn from battle out of fear. Having been highly respected by them, you will fall into dishonor."
+    },
+    {
+      "shloka_number": 36,
+      "sanskrit": "अवाच्यवादांश्च बहून्वदिष्यन्ति तवाहिताः । निन्दन्तस्तव सामर्थ्यं ततो दुःखतरं नु किम् ॥",
+      "transliteration": "avachya vadams cha bahun vadishyanti tava ahitah nindantas tava samarthyam tato duhkha taram nu kim",
+      "explanation": "Your enemies will speak many insulting words, mocking your strength. What could be more painful than that?"
+    },
+    {
+      "shloka_number": 37,
+      "sanskrit": "हतो वा प्राप्स्यसि स्वर्गं जित्वा वा भोक्ष्यसे महीम् । तस्मादुत्तिष्ठ कौन्तेय युद्धाय कृतनिश्चयः ॥",
+      "transliteration": "hato va prapsyasi svargam jitva va bhokshyase mahim tasmad uttishtha kaunteya yuddhaya krita nishchayah",
+      "explanation": "If you are slain, you will attain heaven; if you conquer, you will enjoy the earth. Therefore arise, O son of Kunti, resolved to fight."
+    },
+    {
+      "shloka_number": 38,
+      "sanskrit": "सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ । ततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि ॥",
+      "transliteration": "sukha duhkhe same kritva labhalabhau jayajayau tato yuddhaya yujyasva naivam papam avapsyasi",
+      "explanation": "Treat pleasure and pain, gain and loss, victory and defeat alike. Then engage in battle; thus you will not incur sin."
+    },
+    {
+      "shloka_number": 39,
+      "sanskrit": "एषा तेऽभिहिता सांख्ये बुद्धिर्योगे त्विमां शृणु । बुद्ध्या युक्तो यया पार्थ कर्मबन्धं प्रहास्यसि ॥",
+      "transliteration": "esha te abhihita sankhye buddhir yoge tv imam shrinu buddhya yukto yaya partha karma bandham prahasyasi",
+      "explanation": "Thus far I have described knowledge (Sankhya). Now hear about yoga (the path of action). Equipped with this understanding, you shall free yourself from the bondage of action."
+    },
+    {
+      "shloka_number": 40,
+      "sanskrit": "नेहाभिक्रमनाशोऽस्ति प्रत्यवायो न विद्यते । स्वल्पमप्यस्य धर्मस्य त्रायते महतो भयात् ॥",
+      "transliteration": "neha abhikrama nasho sti pratyavayo na vidyate svalpam apy asya dharmasya trayate mahato bhayat",
+      "explanation": "In this path, no effort is lost and there is no adverse effect. Even a little practice of this dharma protects one from great fear."
+    },
+    {
+      "shloka_number": 41,
+      "sanskrit": "व्यवसायात्मिका बुद्धिरेकेह कुरुनन्दन । बहुशाखा ह्यनन्ताश्च बुद्धयोऽव्यवसायिनाम् ॥",
+      "transliteration": "vyavasayatmika buddhir ekeha kuru nandana bahu shakha hy anantash cha buddhayo avyavasayinam",
+      "explanation": "O son of Kuru, those who are resolute in purpose have a single-pointed determination. The thoughts of the irresolute are many-branched and endless."
+    },
+    {
+      "shloka_number": 42,
+      "sanskrit": "यामिमां पुष्पितां वाचं प्रवदन्त्यविपश्चितः । वेदवादरताः पार्थ नान्यदस्तीति वादिनः ॥",
+      "transliteration": "yam imam pushpitam vacham pravadanty avipashchitah veda vada ratah partha nanyad astiti vadinah",
+      "explanation": "O Partha, the unwise delight in the flowery words of the Vedas, declaring that there is nothing else."
+    },
+    {
+      "shloka_number": 43,
+      "sanskrit": "कामात्मानः स्वर्गपरा जन्मकर्मफलप्रदाम् । क्रियाविशेषबहुलां भोगैश्वर्यगतिं प्रति ॥",
+      "transliteration": "kamatmanah svarga para janma karma phala pradam kriya vishesha bahulam bhogaisvarya gatim prati",
+      "explanation": "Filled with desires and seeking heaven, they speak of rituals that promise rebirth and enjoyment, leading to wealth and pleasure."
+    },
+    {
+      "shloka_number": 44,
+      "sanskrit": "भोगैश्वर्यप्रसक्तानां तयापहृतचेतसाम् । व्यवसायात्मिका बुद्धिः समाधौ न विधीयते ॥",
+      "transliteration": "bhogaisvarya prasaktanam taya apahrita chetasam vyavasayatmika buddhih samadhau na vidhiyate",
+      "explanation": "For those attached to pleasure and power, whose minds are distracted, resolute determination for spiritual realization does not arise."
+    },
+    {
+      "shloka_number": 45,
+      "sanskrit": "त्रैगुण्यविषया वेदा निस्त्रैगुण्यो भवार्जुन । निर्द्वन्द्वो नित्यसत्त्वस्थो निर्योगक्षेम आत्मवान् ॥",
+      "transliteration": "traigunya vishaya veda nistraigunyo bhava arjuna nirdvandvo nitya sattva stho niryoga kshema atmavan",
+      "explanation": "The Vedas deal with the three qualities of nature. Rise above them, O Arjuna. Be free from dualities, steady in purity, and unconcerned with acquisition and preservation."
+    },
+    {
+      "shloka_number": 46,
+      "sanskrit": "यावानर्थ उदपाने सर्वतः सम्प्लुतोदके । तावान्सर्वेषु वेदेषु ब्राह्मणस्य विजानतः ॥",
+      "transliteration": "yavan artha udapane sarvatah samplutodake tavan sarveshu vedeshu brahmanasya vijanatah",
+      "explanation": "As much use as there is in a small well when water is abundant everywhere, so much use is there in all the Vedas for one who truly knows their essence."
+    },
+    {
+      "shloka_number": 47,
+      "sanskrit": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन । मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥",
+      "transliteration": "karmany evadhikaras te ma phaleshu kadachana ma karma phala hetur bhur ma te sango stvakarmani",
+      "explanation": "You have a right to perform your prescribed duty, but not to the fruits of your actions. Do not consider yourself the cause of the results, nor be attached to inaction."
+    },
+    {
+      "shloka_number": 48,
+      "sanskrit": "योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनंजय । सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥",
+      "transliteration": "yogasthah kuru karmani sangam tyaktva dhananjaya siddhy asiddhyoh samo bhutva samatvam yoga uchyate",
+      "explanation": "Perform your duties established in yoga, abandoning attachment, O Dhananjaya. Remain equal in success and failure. Such equanimity is called yoga."
+    },
+    {
+      "shloka_number": 49,
+      "sanskrit": "दूरेण ह्यवरं कर्म बुद्धियोगाद्धनंजय । बुद्धौ शरणमन्विच्छ कृपणाः फलहेतवः ॥",
+      "transliteration": "durena hy avaram karma buddhi yogad dhananjaya buddhau sharanam anvichchha kripanah phala hetavah",
+      "explanation": "O Dhananjaya, action motivated by desire is far inferior to action performed with wisdom. Seek refuge in this wisdom. Those who seek fruits are miserly."
+    },
+    {
+      "shloka_number": 50,
+      "sanskrit": "बुद्धियुक्तो जहातीह उभे सुकृतदुष्कृते । तस्माद्योगाय युज्यस्व योगः कर्मसु कौशलम् ॥",
+      "transliteration": "buddhi yukto jahatiha ubhe sukrita dushkrite tasmad yogaya yujyasva yogah karmasu kaushalam",
+      "explanation": "One established in wisdom discards both good and bad reactions in this life. Therefore engage in yoga. Yoga is skill in action."
+    },
+    {
+      "shloka_number": 51,
+      "sanskrit": "कर्मजं बुद्धियुक्ता हि फलं त्यक्त्वा मनीषिणः । जन्मबन्धविनिर्मुक्ताः पदं गच्छन्त्यनामयम् ॥",
+      "transliteration": "karmajam buddhi yukta hi phalam tyaktva manishinah janma bandha vinirmuktah padam gachchhanti anamayam",
+      "explanation": "The wise, united with understanding, abandon the fruits of action and are freed from the bondage of birth, attaining a state beyond suffering."
+    },
+    {
+      "shloka_number": 52,
+      "sanskrit": "यदा ते मोहकलिलं बुद्धिर्व्यतितरिष्यति । तदा गन्तासि निर्वेदं श्रोतव्यस्य श्रुतस्य च ॥",
+      "transliteration": "yada te moha kalilam buddhir vyatitarishyati tada gantasi nirvedam shrotavyasya shrutasya cha",
+      "explanation": "When your intellect crosses beyond the confusion of delusion, you will become indifferent to what has been heard and what is yet to be heard."
+    },
+    {
+      "shloka_number": 53,
+      "sanskrit": "श्रुतिविप्रतिपन्ना ते यदा स्थास्यति निश्चला । समाधावचला बुद्धिस्तदा योगमवाप्स्यसि ॥",
+      "transliteration": "shruti vipratipanna te yada sthasyati nishchala samadhav achala buddhis tada yogam avapsyasi",
+      "explanation": "When your mind, no longer disturbed by conflicting teachings, stands steady and firm in meditation, then you shall attain yoga."
+    },
+    {
+      "shloka_number": 54,
+      "sanskrit": "अर्जुन उवाच । स्थितप्रज्ञस्य का भाषा समाधिस्थस्य केशव । स्थितधीः किं प्रभाषेत किमासीत व्रजेत किम् ॥",
+      "transliteration": "arjuna uvacha sthita prajnasya ka bhasa samadhi sthasya keshava sthita dhih kim prabhasheta kim asita vrajeta kim",
+      "explanation": "Arjuna said: O Keshava, what are the characteristics of one whose wisdom is steady and who is absorbed in meditation? How does such a person speak, sit, and walk?"
+    },
+    {
+      "shloka_number": 55,
+      "sanskrit": "श्रीभगवानुवाच । प्रजहाति यदा कामान्सर्वान्पार्थ मनोगतान् । आत्मन्येवात्मना तुष्टः स्थितप्रज्ञस्तदोच्यते ॥",
+      "transliteration": "shri bhagavan uvacha prajahati yada kaman sarvan partha mano gatan atmani eva atmana tushtah sthita prajnas tad uchyate",
+      "explanation": "The Lord said: When a person gives up all desires arising in the mind and is satisfied in the Self alone, then he is said to be of steady wisdom."
+    },
+    {
+      "shloka_number": 56,
+      "sanskrit": "दुःखेष्वनुद्विग्नमनाः सुखेषु विगतस्पृहः । वीतरागभयक्रोधः स्थितधीर्मुनिरुच्यते ॥",
+      "transliteration": "duhkheshu anudvigna manah sukheshu vigata sprihah vita raga bhaya krodhah sthita dhir munir uchyate",
+      "explanation": "One who is not disturbed in sorrow, free from longing in pleasure, and free from attachment, fear, and anger is called a sage of steady mind."
+    },
+    {
+      "shloka_number": 57,
+      "sanskrit": "यः सर्वत्रानभिस्नेहस्तत्तत्प्राप्य शुभाशुभम् । नाभिनन्दति न द्वेष्टि तस्य प्रज्ञा प्रतिष्ठिता ॥",
+      "transliteration": "yah sarvatra anabhisnehas tat tat prapya shubhashubham nabhinandati na dveshti tasya prajna pratishthita",
+      "explanation": "He who is without attachment everywhere, neither rejoices nor hates when encountering good or evil, his wisdom is firmly established."
+    },
+    {
+      "shloka_number": 58,
+      "sanskrit": "यदा संहरते चायं कूर्मोऽङ्गानीव सर्वशः । इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता ॥",
+      "transliteration": "yada samharate chayam kurmo nganiva sarvashah indriyani indriyarthebhyas tasya prajna pratishthita",
+      "explanation": "When, like a tortoise withdrawing its limbs, one withdraws the senses from sense objects, then his wisdom is firmly established."
+    },
+    {
+      "shloka_number": 59,
+      "sanskrit": "विषया विनिवर्तन्ते निराहारस्य देहिनः । रसवर्जं रसोऽप्यस्य परं दृष्ट्वा निवर्तते ॥",
+      "transliteration": "vishaya vinivartante niraharasya dehinah rasa varjam raso py asya param drishtva nivartate",
+      "explanation": "Sense objects fall away for the abstinent, but the taste for them remains. However, upon experiencing the Supreme, even that taste disappears."
+    },
+    {
+      "shloka_number": 60,
+      "sanskrit": "यततो ह्यपि कौन्तेय पुरुषस्य विपश्चितः । इन्द्रियाणि प्रमाथीनि हरन्ति प्रसभं मनः ॥",
+      "transliteration": "yatato hy api kaunteya purushasya vipashchitah indriyani pramathini haranti prasabham manah",
+      "explanation": "Even for a wise person striving for self-control, the turbulent senses can forcibly carry away the mind."
+    },
+    {
+      "shloka_number": 61,
+      "sanskrit": "तानि सर्वाणि संयम्य युक्त आसीत मत्परः । वशे हि यस्येन्द्रियाणि तस्य प्रज्ञा प्रतिष्ठिता ॥",
+      "transliteration": "tani sarvani samyamya yukta asita mat parah vashe hi yasya indriyani tasya prajna pratishthita",
+      "explanation": "Controlling all the senses and remaining devoted to Me, one whose senses are under control has steady wisdom."
+    },
+    {
+      "shloka_number": 62,
+      "sanskrit": "ध्यायतो विषयान्पुंसः सङ्गस्तेषूपजायते । सङ्गात्संजायते कामः कामात्क्रोधोऽभिजायते ॥",
+      "transliteration": "dhyayato vishayan pumsah sangas teshu upajayate sangat sanjayate kamah kamat krodho bhijayate",
+      "explanation": "While contemplating sense objects, attachment arises; from attachment comes desire, and from desire arises anger."
+    },
+    {
+      "shloka_number": 63,
+      "sanskrit": "क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः । स्मृतिभ्रंशाद्बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ॥",
+      "transliteration": "krodhad bhavati sammohah sammohat smriti vibhramah smriti bhramshad buddhi nasho buddhi nashat pranashyati",
+      "explanation": "From anger arises delusion; from delusion comes confusion of memory; from confusion of memory comes loss of intelligence; and from loss of intelligence one perishes."
+    },
+    {
+      "shloka_number": 64,
+      "sanskrit": "रागद्वेषवियुक्तैस्तु विषयानिन्द्रियैश्चरन् । आत्मवश्यैर्विधेयात्मा प्रसादमधिगच्छति ॥",
+      "transliteration": "raga dvesha viyuktais tu vishayan indriyais charan atma vashyaih vidheyatma prasadam adhigachchhati",
+      "explanation": "But one who moves among objects with senses controlled and free from attachment and aversion attains peace."
+    },
+    {
+      "shloka_number": 65,
+      "sanskrit": "प्रसादे सर्वदुःखानां हानिरस्योपजायते । प्रसन्नचेतसो ह्याशु बुद्धिः पर्यवतिष्ठते ॥",
+      "transliteration": "prasade sarva duhkhanam hanir asya upajayate prasanna chetasoh hy ashu buddhih paryavatishthate",
+      "explanation": "In peace, all sorrows are destroyed; for the tranquil-minded, intelligence soon becomes steady."
+    },
+    {
+      "shloka_number": 66,
+      "sanskrit": "नास्ति बुद्धिरयुक्तस्य न चायुक्तस्य भावना । न चाभावयतः शान्तिरशान्तस्य कुतः सुखम् ॥",
+      "transliteration": "nasti buddhir ayuktasya na cha ayuktasya bhavana na cha abhavayatah shantir ashantasya kutah sukham",
+      "explanation": "For one who lacks discipline, there is no wisdom; without wisdom, there is no meditation; without meditation, there is no peace; and without peace, how can there be happiness?"
+    },
+    {
+      "shloka_number": 67,
+      "sanskrit": "इन्द्रियाणां हि चरतां यन्मनोऽनुविधीयते । तदस्य हरति प्रज्ञां वायुर्नावमिवाम्भसि ॥",
+      "transliteration": "indriyanam hi charatam yan mano anuvidhiyate tad asya harati prajnam vayur navam iva ambhasi",
+      "explanation": "As a boat is swept away by the wind on water, so even one of the roaming senses on which the mind focuses can carry away one's wisdom."
+    },
+    {
+      "shloka_number": 68,
+      "sanskrit": "तस्माद्यस्य महाबाहो निगृहीतानि सर्वशः । इन्द्रियाणीन्द्रियार्थेभ्यस्तस्य प्रज्ञा प्रतिष्ठिता ॥",
+      "transliteration": "tasmad yasya mahabaho nigrihitani sarvashah indriyani indriyarthebhyas tasya prajna pratishthita",
+      "explanation": "Therefore, O mighty-armed, one whose senses are fully restrained from sense objects has steady wisdom."
+    },
+    {
+      "shloka_number": 69,
+      "sanskrit": "या निशा सर्वभूतानां तस्यां जागर्ति संयमी । यस्यां जाग्रति भूतानि सा निशा पश्यतो मुनेः ॥",
+      "transliteration": "ya nisha sarva bhutanam tasyam jagarti samyami yasyam jagrati bhutani sa nisha pashyato muneh",
+      "explanation": "What is night for all beings is the time of awakening for the disciplined sage; what is awakening for all beings is night for the sage who sees."
+    },
+    {
+      "shloka_number": 70,
+      "sanskrit": "आपूर्यमाणमचलप्रतिष्ठं समुद्रमापः प्रविशन्ति यद्वत् । तद्वत्कामा यं प्रविशन्ति सर्वे स शान्तिमाप्नोति न कामकामी ॥",
+      "transliteration": "apuryamanam achala pratishtham samudram apah pravishanti yadvat tadvat kama yam pravishanti sarve sa shantim apnoti na kama kami",
+      "explanation": "As rivers flow into the ocean, which remains steady and unmoved, so desires enter the one who is steady; such a person attains peace, not the one who longs for desires."
+    },
+    {
+      "shloka_number": 71,
+      "sanskrit": "विहाय कामान्यः सर्वान्पुमांश्चरति निःस्पृहः । निर्ममो निरहङ्कारः स शान्तिमधिगच्छति ॥",
+      "transliteration": "vihaya kaman yah sarvan pumans charati nispraha nirmamo nirahankarah sa shantim adhigachchhati",
+      "explanation": "One who abandons all desires, lives free from longing, without possessiveness and ego, attains peace."
+    },
+    {
+      "shloka_number": 72,
+      "sanskrit": "एषा ब्राह्मी स्थितिः पार्थ नैनां प्राप्य विमुह्यति । स्थित्वास्यामन्तकालेऽपि ब्रह्मनिर्वाणमृच्छति ॥",
+      "transliteration": "esha brahmi sthitih partha nainam prapya vimuhyati sthitva asyam anta kale api brahma nirvanam richchhati",
+      "explanation": "This is the state of spiritual realization, O Partha. Having attained it, one is never deluded. Even at the time of death, one established in this state attains liberation."
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "chapter_number": 13,
+  "chapter_title": "Kshetra Kshetrajna Vibhaga Yoga",
+  "shlokas": [
+    {
+      "shloka_number": 1,
+      "sanskrit": "अर्जुन उवाच । प्रकृतिं पुरुषं चैव क्षेत्रं क्षेत्रज्ञमेव च । एतद्वेदितुमिच्छामि ज्ञानं ज्ञेयं च केशव ॥",
+      "transliteration": "arjuna uvacha prakritim purusham cha eva kshetram kshetrajnam eva cha etat veditum icchami jnanam jneyam cha keshava",
+      "explanation": "Arjuna said: I wish to understand Prakriti and Purusha, the field and the knower of the field, knowledge and the object of knowledge."
+    },
+    {
+      "shloka_number": 2,
+      "sanskrit": "श्रीभगवानुवाच । इदं शरीरं कौन्तेय क्षेत्रमित्यभिधीयते । एतद्यो वेत्ति तं प्राहुः क्षेत्रज्ञ इति तद्विदः ॥",
+      "transliteration": "shri bhagavan uvacha idam shariram kaunteya kshetram iti abhidhiyate etat yo vetti tam prahuh kshetrajna iti tad vidah",
+      "explanation": "The Lord said: This body is called the field; one who knows it is called the knower of the field."
+    },
+    {
+      "shloka_number": 3,
+      "sanskrit": "क्षेत्रज्ञं चापि मां विद्धि सर्वक्षेत्रेषु भारत । क्षेत्रक्षेत्रज्ञयोर्ज्ञानं यत्तज्ज्ञानं मतं मम ॥",
+      "transliteration": "kshetrajnam cha api mam viddhi sarva kshetreshu bharata kshetra kshetrajnyayoh jnanam yat tat jnanam matam mama",
+      "explanation": "Know Me as the knower in all fields; the knowledge of field and knower is true knowledge."
+    },
+    {
+      "shloka_number": 4,
+      "sanskrit": "तत्क्षेत्रं यच्च यादृक्च यद्विकारि यतश्च यत् । स च यो यत्प्रभावश्च तत्समासेन मे श्रृणु ॥",
+      "transliteration": "tat kshetram yat cha yadrik cha yad vikari yatas cha yat sa cha yah yat prabhavah cha tat samasena me shrinu",
+      "explanation": "Hear from Me briefly what the field is, its nature, modifications, source, and the powers of the knower."
+    },
+    {
+      "shloka_number": 5,
+      "sanskrit": "ऋषिभिर्बहुधा गीतं छन्दोभिर्विविधैः पृथक् । ब्रह्मसूत्रपदैश्चैव हेतुमद्भिर्विनिश्चितैः ॥",
+      "transliteration": "rishibhir bahudha gitam chhandobhir vividhaih prithak brahma sutra padaish cha eva hetumadbhir vinishchitaih",
+      "explanation": "This has been sung by sages in many ways, explained in various hymns and reasoned conclusions."
+    },
+    {
+      "shloka_number": 6,
+      "sanskrit": "महाभूतान्यहंकारो बुद्धिरव्यक्तमेव च । इन्द्रियाणि दशैकं च पञ्च चेन्द्रियगोचराः ॥",
+      "transliteration": "maha bhutani ahankarah buddhih avyakta eva cha indriyani dasha ekam cha pancha cha indriya gocharah",
+      "explanation": "The five great elements, ego, intellect, the unmanifest, ten senses, the mind, and the five sense-objects."
+    },
+    {
+      "shloka_number": 7,
+      "sanskrit": "इच्छा द्वेषः सुखं दुःखं संघातश्चेतना धृतिः । एतत्क्षेत्रं समासेन सविकारमुदाहृतम् ॥",
+      "transliteration": "iccha dveshah sukham duhkham sanghatah chetana dhritih etat kshetram samasena sa vikaram udahritam",
+      "explanation": "Desire, aversion, pleasure, pain, body, consciousness, and fortitude — this is the field with its modifications."
+    },
+    {
+      "shloka_number": 8,
+      "sanskrit": "अमानित्वमदम्भित्वमहिंसा क्षान्तिरार्जवम् । आचार्योपासनं शौचं स्थैर्यमात्मविनिग्रहः ॥",
+      "transliteration": "amanitvam adambhitvam ahimsa kshantih arjavam acharya upasanam shaucham sthairyam atma vinigrahah",
+      "explanation": "Humility, absence of pride, nonviolence, forgiveness, straightforwardness, reverence to teacher, purity, steadiness, self-control."
+    },
+    {
+      "shloka_number": 9,
+      "sanskrit": "इन्द्रियार्थेषु वैराग्यमनहंकार एव च । जन्ममृत्युजराव्याधिदुःखदोषानुदर्शनम् ॥",
+      "transliteration": "indriya artheshu vairagyam anahankara eva cha janma mrityu jara vyadhi duhkha dosha anudarshanam",
+      "explanation": "Detachment from sense objects, absence of ego, awareness of the suffering in birth, death, old age, and disease."
+    },
+    {
+      "shloka_number": 10,
+      "sanskrit": "असक्तिरनभिष्वङ्गः पुत्रदारगृहादिषु । नित्यं च समचित्तत्वमिष्टानिष्टोपपत्तिषु ॥",
+      "transliteration": "asaktih anabhishvangah putra dara griha adishu nityam cha sama chittatvam ishta anishta upapattishu",
+      "explanation": "Non-attachment to family and home, and constant equanimity in favorable and unfavorable situations."
+    },
+
+    {
+      "shloka_number": 11,
+      "sanskrit": "मयि चानन्ययोगेन भक्तिरव्यभिचारिणी । विविक्तदेशसेवित्वमरतिर्जनसंसदि ॥",
+      "transliteration": "mayi cha ananya yogena bhaktih avyabhicharini vivikta desha sevitvam aratih jana samsadi",
+      "explanation": "Unwavering devotion to Me, love of solitude, and disinterest in worldly gatherings."
+    },
+    {
+      "shloka_number": 12,
+      "sanskrit": "अध्यात्मज्ञाननित्यत्वं तत्त्वज्ञानार्थदर्शनम् । एतज्ज्ञानमिति प्रोक्तमज्ञानं यदतोऽन्यथा ॥",
+      "transliteration": "adhyatma jnana nityatvam tattva jnana artha darshanam etat jnanam iti proktam ajnanam yat atah anyatha",
+      "explanation": "Constancy in self-knowledge and understanding truth — this is knowledge; anything else is ignorance."
+    },
+    {
+      "shloka_number": 13,
+      "sanskrit": "ज्ञेयं यत्तत्प्रवक्ष्यामि यज्ज्ञात्वामृतमश्नुते । अनादिमत्परं ब्रह्म न सत् तन्नासदुच्यते ॥",
+      "transliteration": "jneyam yat tat pravakshyami yat jnatva amritam ashnute anadi mat param brahma na sat tat na asat uchyate",
+      "explanation": "I shall describe the knowable, knowing which one attains immortality — the beginningless Supreme Brahman, said to be neither being nor non-being."
+    },
+    {
+      "shloka_number": 14,
+      "sanskrit": "सर्वतः पाणिपादं तत्सर्वतोऽक्षिशिरोमुखम् । सर्वतः श्रुतिमल्लोके सर्वमावृत्य तिष्ठति ॥",
+      "transliteration": "sarvatah pani padam tat sarvato akshi shiro mukham sarvatah shruti mat loke sarvam avritya tishthati",
+      "explanation": "With hands and feet everywhere, eyes, heads and faces everywhere, ears everywhere, It pervades everything."
+    },
+    {
+      "shloka_number": 15,
+      "sanskrit": "सर्वेन्द्रियगुणाभासं सर्वेन्द्रियविवर्जितम् । असक्तं सर्वभृच्चैव निर्गुणं गुणभोक्तृ च ॥",
+      "transliteration": "sarva indriya guna abhasam sarva indriya vivarjitam asaktam sarva bhrit cha eva nirgunam guna bhoktru cha",
+      "explanation": "It appears as the functions of all senses yet is without senses; unattached yet sustaining all; beyond qualities yet experiencing them."
+    },
+    {
+      "shloka_number": 16,
+      "sanskrit": "बहिरन्तश्च भूतानामचरं चरमेव च । सूक्ष्मत्वात्तदविज्ञेयं दूरस्थं चान्तिके च तत् ॥",
+      "transliteration": "bahih antah cha bhutanam acharam charam eva cha sukshmatvat tat avijneyam durastham cha antike cha tat",
+      "explanation": "It is inside and outside all beings, moving and unmoving; subtle and unknowable, far yet near."
+    },
+    {
+      "shloka_number": 17,
+      "sanskrit": "अविभक्तं च भूतेषु विभक्तमिव च स्थितम् । भूतभर्तृ च तज्ज्ञेयं ग्रसिष्णु प्रभविष्णु च ॥",
+      "transliteration": "avibhaktam cha bhuteshu vibhaktam iva cha sthitam bhuta bhartru cha tat jneyam grasishnu prabhavishnu cha",
+      "explanation": "Undivided in beings yet appearing divided; the sustainer, devourer, and origin of all."
+    },
+    {
+      "shloka_number": 18,
+      "sanskrit": "ज्योतिषामपि तज्ज्योतिस्तमसः परमुच्यते । ज्ञानं ज्ञेयं ज्ञानगम्यं हृदि सर्वस्य विष्ठितम् ॥",
+      "transliteration": "jyotisham api tat jyotih tamasah param uchyate jnanam jneyam jnana gamyam hridi sarvasya vishthitam",
+      "explanation": "It is the light of all lights, beyond darkness; knowledge, the object of knowledge, and the goal of knowledge, dwelling in all hearts."
+    },
+    {
+      "shloka_number": 19,
+      "sanskrit": "इति क्षेत्रं तथा ज्ञानं ज्ञेयं चोक्तं समासतः । मद्भक्त एतद्विज्ञाय मद्भावायोपपद्यते ॥",
+      "transliteration": "iti kshetram tatha jnanam jneyam cha uktam samasatah mad bhakta etat vijnaya mad bhavaya upapadyate",
+      "explanation": "Thus the field, knowledge, and the knowable have been briefly described. Understanding this, My devotee attains My nature."
+    },
+    {
+      "shloka_number": 20,
+      "sanskrit": "प्रकृतिं पुरुषं चैव विद्ध्यनादी उभावपि । विकारांश्च गुणांश्चैव विद्धि प्रकृतिसंभवान् ॥",
+      "transliteration": "prakritim purusham cha eva viddhi anadi ubhau api vikaransh cha gunansh cha eva viddhi prakriti sambhavan",
+      "explanation": "Know both Prakriti and Purusha as beginningless; modifications and qualities arise from Prakriti."
+    },
+    {
+      "shloka_number": 21,
+      "sanskrit": "कार्यकारणकर्तृत्वे हेतुः प्रकृतिरुच्यते । पुरुषः सुखदुःखानां भोक्तृत्वे हेतुरुच्यते ॥",
+      "transliteration": "karya karana kartritve hetuh prakritih uchyate purushah sukha duhkhanam bhoktritve hetuh uchyate",
+      "explanation": "Prakriti is the cause of agency and effects; Purusha is the experiencer of pleasure and pain."
+    },
+    {
+      "shloka_number": 22,
+      "sanskrit": "पुरुषः प्रकृतिस्थो हि भुङ्क्ते प्रकृतिजान्गुणान् । कारणं गुणसंगोऽस्य सदसद्योनिजन्मसु ॥",
+      "transliteration": "purushah prakriti stho hi bhunkte prakriti jan gunan karanam guna sango asya sat asat yoni janmasu",
+      "explanation": "Dwelling in Prakriti, Purusha experiences its qualities; attachment to these qualities causes birth in good and evil wombs."
+    },
+    {
+      "shloka_number": 23,
+      "sanskrit": "उपद्रष्टानुमन्ता च भर्ता भोक्ता महेश्वरः । परमात्मेति चाप्युक्तो देहेऽस्मिन्पुरुषः परः ॥",
+      "transliteration": "upadrasta anumanta cha bharta bhokta maheshvarah paramatma iti cha api uktah dehe asmin purushah parah",
+      "explanation": "The Supreme Self in this body is the witness, permitter, sustainer, enjoyer, and the Supreme Lord."
+    },
+    {
+      "shloka_number": 24,
+      "sanskrit": "य एवं वेत्ति पुरुषं प्रकृतिं च गुणैः सह । सर्वथा वर्तमानोऽपि न स भूयोऽभिजायते ॥",
+      "transliteration": "ya evam vetti purusham prakritim cha gunaih saha sarvatha vartamano api na sa bhuyo abhijayate",
+      "explanation": "One who understands Purusha and Prakriti with their qualities is not reborn."
+    },
+    {
+      "shloka_number": 25,
+      "sanskrit": "ध्यानेनात्मनि पश्यन्ति केचिदात्मानमात्मना । अन्ये सांख्येन योगेन कर्मयोगेन चापरे ॥",
+      "transliteration": "dhyanena atmani pashyanti kechid atmanam atmana anye sankhyena yogena karma yogena cha apare",
+      "explanation": "Some realize the Self through meditation, others through knowledge, and others through selfless action."
+    },
+    {
+      "shloka_number": 26,
+      "sanskrit": "अन्ये त्वेवमजानन्तः श्रुत्वान्येभ्य उपासते । तेऽपि चातितरन्त्येव मृत्युं श्रुतिपरायणाः ॥",
+      "transliteration": "anye tu evam ajanantah shrutva anyebhyah upasate te api cha atitaranti eva mrityum shruti parayanah",
+      "explanation": "Others who do not know thus worship after hearing from others; they too cross beyond death."
+    },
+    {
+      "shloka_number": 27,
+      "sanskrit": "यावत्सञ्जायते किञ्चित्सत्त्वं स्थावरजङ्गमम् । क्षेत्रक्षेत्रज्ञसंयोगात्तद्विद्धि भरतर्षभ ॥",
+      "transliteration": "yavat sanjayate kinchit sattvam sthavara jangamam kshetra kshetrajna samyogat tat viddhi bharatarshabha",
+      "explanation": "Whatever is born, moving or unmoving, arises from the union of field and knower."
+    },
+    {
+      "shloka_number": 28,
+      "sanskrit": "समं सर्वेषु भूतेषु तिष्ठन्तं परमेश्वरम् । विनश्यत्स्वविनश्यन्तं यः पश्यति स पश्यति ॥",
+      "transliteration": "samam sarveshu bhuteshu tishthantam parameshvaram vinashyatsu avinashyantam yah pashyati sa pashyati",
+      "explanation": "He truly sees who perceives the Supreme Lord equally present in all beings, undying amidst the dying."
+    },
+    {
+      "shloka_number": 29,
+      "sanskrit": "समं पश्यन्हि सर्वत्र समवस्थितमीश्वरम् । न हिनस्त्यात्मनात्मानं ततो याति परां गतिम् ॥",
+      "transliteration": "samam pashyan hi sarvatra sama avasthitam ishvaram na hinasti atmana atmanam tato yati param gatim",
+      "explanation": "Seeing the Lord equally present everywhere, he does not harm himself and attains the supreme goal."
+    },
+    {
+      "shloka_number": 30,
+      "sanskrit": "प्रकृत्यैव च कर्माणि क्रियमाणानि सर्वशः । यः पश्यति तथात्मानमकर्तारं स पश्यति ॥",
+      "transliteration": "prakritya eva cha karmani kriyamanani sarvashah yah pashyati tatha atmanam akartaram sa pashyati",
+      "explanation": "He truly sees who understands that actions are performed by Prakriti alone and the Self is non-agent."
+    },
+    {
+      "shloka_number": 31,
+      "sanskrit": "यदा भूतपृथग्भावमेकस्थमनुपश्यति । तत एव च विस्तारं ब्रह्म सम्पद्यते तदा ॥",
+      "transliteration": "yada bhuta prithag bhavam eka stham anupashyati tata eva cha vistaram brahma sampadyate tada",
+      "explanation": "When one sees the diversity of beings rooted in the One, he attains Brahman."
+    },
+    {
+      "shloka_number": 32,
+      "sanskrit": "अनादित्वान्निर्गुणत्वात्परमात्मायमव्ययः । शरीरस्थोऽपि कौन्तेय न करोति न लिप्यते ॥",
+      "transliteration": "anaditvat nirgunatvat paramatma ayam avyayah sharira sthah api kaunteya na karoti na lipyate",
+      "explanation": "Being beginningless and without qualities, the Supreme Self, though dwelling in the body, neither acts nor is tainted."
+    },
+    {
+      "shloka_number": 33,
+      "sanskrit": "यथा सर्वगतं सौक्ष्म्यादाकाशं नोपलिप्यते । सर्वत्रावस्थितो देहे तथात्मा नोपलिप्यते ॥",
+      "transliteration": "yatha sarva gatam saukshmyat akasham na upalipyate sarvatra avasthito dehe tatha atma na upalipyate",
+      "explanation": "Just as space, being subtle, is not tainted, so the Self is not tainted though present in the body."
+    },
+    {
+      "shloka_number": 34,
+      "sanskrit": "यथा प्रकाशयत्येकः कृत्स्नं लोकमिमं रविः । क्षेत्रं क्षेत्री तथा कृत्स्नं प्रकाशयति भारत ॥",
+      "transliteration": "yatha prakashayati ekah kritsnam lokam imam ravih kshetram kshetri tatha kritsnam prakashayati bharata",
+      "explanation": "As the sun illumines the world, so the knower illumines the field."
+    },
+    {
+      "shloka_number": 35,
+      "sanskrit": "क्षेत्रक्षेत्रज्ञयोरेवमन्तरं ज्ञानचक्षुषा । भूतप्रकृतिमोक्षं च ये विदुर्यान्ति ते परम् ॥",
+      "transliteration": "kshetra kshetrajnyayoh evam antaram jnana chakshusha bhuta prakriti moksham cha ye viduh yanti te param",
+      "explanation": "Those who perceive the distinction between field and knower and the liberation from Prakriti attain the Supreme."
+    }
+  ]
+}

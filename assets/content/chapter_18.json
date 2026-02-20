@@ -1,0 +1,474 @@
+{
+  "chapter_number": 18,
+  "chapter_title": "Moksha-Sannyasa Yoga",
+  "shlokas": [
+    {
+      "shloka_number": 1,
+      "sanskrit": "अर्जुन उवाच । संन्यासस्य महाबाहो तत्त्वमिच्छामि वेदितुम् । त्यागस्य च हृषीकेश पृथक्केशिनिषूदन ॥",
+      "transliteration": "arjuna uvacha sannyasasya mahabaho tattvam icchami veditum tyagasya cha hrishikesha prithak keshinisudana",
+      "explanation": "Arjuna said: O mighty-armed, I wish to understand the nature of renunciation and sacrifice."
+    },
+    {
+      "shloka_number": 2,
+      "sanskrit": "श्रीभगवानुवाच । काम्यानां कर्मणां न्यासं संन्यासं कवयो विदुः । सर्वकर्मफलत्यागं प्राहुस्त्यागं विचक्षणाः ॥",
+      "transliteration": "shri bhagavan uvacha kamyanam karmanam nyasam sannyasam kavayo viduh sarva karma phala tyagam prahuh tyagam vichakshanah",
+      "explanation": "The Lord said: Renunciation is giving up desire-driven actions; tyaga is relinquishing the fruits of actions."
+    },
+    {
+      "shloka_number": 3,
+      "sanskrit": "त्याज्यं दोषवदित्येके कर्म प्राहुर्मनीषिणः । यज्ञदानतपःकर्म न त्याज्यमिति चापरे ॥",
+      "transliteration": "tyajyam doshavat iti eke karma prahur manishinah yajna dana tapah karma na tyajyam iti cha apare",
+      "explanation": "Some declare action should be abandoned as faulty; others say sacrifice, charity, and austerity should not be given up."
+    },
+    {
+      "shloka_number": 4,
+      "sanskrit": "निश्चयं शृणु मे तत्र त्यागे भरतसत्तम । त्यागो हि पुरुषव्याघ्र त्रिविधः सम्प्रकीर्तितः ॥",
+      "transliteration": "nishchayam shrinu me tatra tyage bharata sattama tyago hi purusha vyaghra trividha samprakirtitah",
+      "explanation": "Hear My conclusion about renunciation; it is declared to be of three kinds."
+    },
+    {
+      "shloka_number": 5,
+      "sanskrit": "यज्ञदानतपःकर्म न त्याज्यं कार्यमेव तत् । यज्ञो दानं तपश्चैव पावनानि मनीषिणाम् ॥",
+      "transliteration": "yajna dana tapah karma na tyajyam karyam eva tat yajnah danam tapah cha eva pavanani manishinam",
+      "explanation": "Acts of sacrifice, charity, and austerity should not be abandoned; they purify the wise."
+    },
+    {
+      "shloka_number": 6,
+      "sanskrit": "एतान्यपि तु कर्माणि सङ्गं त्यक्त्वा फलानि च । कर्तव्यानीति मे पार्थ निश्चितं मतमुत्तमम् ॥",
+      "transliteration": "etani api tu karmani sangam tyaktva phalani cha kartavyani iti me partha nishchitam matam uttamam",
+      "explanation": "These actions should be performed without attachment and without desire for results."
+    },
+    {
+      "shloka_number": 7,
+      "sanskrit": "नियतस्य तु संन्यासः कर्मणो नोपपद्यते । मोहात्तस्य परित्यागस्तामसः परिकीर्तितः ॥",
+      "transliteration": "niyatasya tu sannyasah karmano na upapadyate mohat tasya parityagah tamasah parikirtitah",
+      "explanation": "Renouncing prescribed duties out of delusion is declared tamasic."
+    },
+    {
+      "shloka_number": 8,
+      "sanskrit": "दुःखमित्येव यत्कर्म कायक्लेशभयात्त्यजेत् । स कृत्वा राजसं त्यागं नैव त्यागफलं लभेत् ॥",
+      "transliteration": "duhkham iti eva yat karma kaya klesha bhayat tyajet sa kritva rajasam tyagam na eva tyaga phalam labhet",
+      "explanation": "Abandoning action out of fear of discomfort is rajasic renunciation."
+    },
+    {
+      "shloka_number": 9,
+      "sanskrit": "कार्यमित्येव यत्कर्म नियतं क्रियतेऽर्जुन । सङ्गं त्यक्त्वा फलं चैव स त्यागः सात्त्विको मतः ॥",
+      "transliteration": "karyam iti eva yat karma niyatam kriyate arjuna sangam tyaktva phalam cha eva sa tyagah sattviko matah",
+      "explanation": "Performing duty without attachment to results is sattvic renunciation."
+    },
+    {
+      "shloka_number": 10,
+      "sanskrit": "न द्वेष्ट्यकुशलं कर्म कुशले नानुषज्जते । त्यागी सत्त्वसमाविष्टो मेधावी छिन्नसंशयः ॥",
+      "transliteration": "na dveshti akushalam karma kushale na anushajjate tyagi sattva samavishto medhavi chhinna samshayah",
+      "explanation": "A true renunciate neither hates unpleasant work nor clings to pleasant work."
+    },
+    {
+      "shloka_number": 11,
+      "sanskrit": "न हि देहभृता शक्यं त्यक्तुं कर्माण्यशेषतः । यस्तु कर्मफलत्यागी स त्यागीत्यभिधीयते ॥",
+      "transliteration": "na hi deha bhrita shakyam tyaktum karmani asheshatah yas tu karma phala tyagi sa tyagi iti abhidhiyate",
+      "explanation": "It is impossible to renounce all action entirely; one who renounces the fruits of action is truly a renunciate."
+    },
+    {
+      "shloka_number": 12,
+      "sanskrit": "अनिष्टमिष्टं मिश्रं च त्रिविधं कर्मणः फलम् । भवत्यत्यागिनां प्रेत्य न तु संन्यासिनां क्वचित् ॥",
+      "transliteration": "anishta mishtam mishram cha trividham karmanah phalam bhavati atyaginam pretya na tu sannyasinam kvachit",
+      "explanation": "Threefold results—pleasant, unpleasant, and mixed—accrue after death to those attached to action, but not to renunciates."
+    },
+    {
+      "shloka_number": 13,
+      "sanskrit": "पञ्चैतानि महाबाहो कारणानि निबोध मे । सांख्ये कृतान्ते प्रोक्तानि सिद्धये सर्वकर्मणाम् ॥",
+      "transliteration": "pancha etani mahabaho karanani nibodha me sankhye kritante proktani siddhaye sarva karmanam",
+      "explanation": "Learn from Me the five causes of all actions as declared in Sankhya philosophy."
+    },
+    {
+      "shloka_number": 14,
+      "sanskrit": "अधिष्ठानं तथा कर्ता करणं च पृथग्विधम् । विविधाश्च पृथक्चेष्टा दैवं चैवात्र पञ्चमम् ॥",
+      "transliteration": "adhishthanam tatha karta karanam cha prithag vidham vividhash cha prithak cheshta daivam cha eva atra panchamam",
+      "explanation": "The body, the doer, the senses, various efforts, and the divine factor—these are the five causes of action."
+    },
+    {
+      "shloka_number": 15,
+      "sanskrit": "शरीरवाङ्मनोभिर्यत्कर्म प्रारभते नरः । न्याय्यं वा विपरीतं वा पञ्चैते तस्य हेतवः ॥",
+      "transliteration": "sharira vang manobhih yat karma prarabhate narah nyayyam va viparitam va pancha ete tasya hetavah",
+      "explanation": "Whatever action a person performs—right or wrong—these five are its causes."
+    },
+    {
+      "shloka_number": 16,
+      "sanskrit": "तत्रैवं सति कर्तारमात्मानं केवलं तु यः । पश्यत्यकृतबुद्धित्वान्न स पश्यति दुर्मतिः ॥",
+      "transliteration": "tatra evam sati kartaram atmanam kevalam tu yah pashyati akrita buddhitvan na sa pashyati durmatih",
+      "explanation": "One who sees the self alone as the doer, lacking understanding, does not truly see."
+    },
+    {
+      "shloka_number": 17,
+      "sanskrit": "यस्य नाहंकृतो भावो बुद्धिर्यस्य न लिप्यते । हत्वाऽपि स इमाँल्लोकान्न हन्ति न निबध्यते ॥",
+      "transliteration": "yasya na aham kritah bhavah buddhih yasya na lipyate hatva api sa imaan lokan na hanti na nibadhyate",
+      "explanation": "One free from ego and attachment is not bound even by killing in duty."
+    },
+    {
+      "shloka_number": 18,
+      "sanskrit": "ज्ञानं ज्ञेयं परिज्ञाता त्रिविधा कर्मचोदना । करणं कर्म कर्तेति त्रिविधः कर्मसंग्रहः ॥",
+      "transliteration": "jnanam jneyam parijnata trividha karma chodana karanam karma karta iti trividha karma sangrahah",
+      "explanation": "Knowledge, the object of knowledge, and the knower motivate action; instrument, action, and doer form the threefold basis of action."
+    },
+    {
+      "shloka_number": 19,
+      "sanskrit": "ज्ञानं कर्म च कर्ता च त्रिधैव गुणभेदतः । प्रोच्यते गुणसङ्ख्याने यथावच्छृणु तान्यपि ॥",
+      "transliteration": "jnanam karma cha karta cha tridha eva guna bhedatah prochyate guna sankhyane yathavat shrinu tani api",
+      "explanation": "Knowledge, action, and doer are declared threefold according to the gunas."
+    },
+    {
+      "shloka_number": 20,
+      "sanskrit": "सर्वभूतेषु येनैकं भावमव्ययमीक्षते । अविभक्तं विभक्तेषु तज्ज्ञानं विद्धि सात्त्विकम् ॥",
+      "transliteration": "sarva bhuteshu yena ekam bhavam avyayam ikshate avibhaktam vibhakteshu tat jnanam viddhi sattvikam",
+      "explanation": "That knowledge by which one sees a single imperishable reality in all beings is sattvic."
+    },
+    {
+      "shloka_number": 21,
+      "sanskrit": "पृथक्त्वेन तु यज्ज्ञानं नानाभावान्पृथग्विधान् । वेत्ति सर्वेषु भूतेषु तज्ज्ञानं विद्धि राजसम् ॥",
+      "transliteration": "prithaktvena tu yat jnanam nana bhavan prithag vidhan vetti sarveshu bhuteshu tat jnanam viddhi rajasam",
+      "explanation": "Knowledge that sees diversity as separate in all beings is rajasic."
+    },
+    {
+      "shloka_number": 22,
+      "sanskrit": "यत्तु कृत्स्नवदेकस्मिन्कार्ये सक्तमहैतुकम् । अतत्त्वार्थवदल्पं च तत्तामसमुदाहृतम् ॥",
+      "transliteration": "yat tu kritsnavat ekasmin karye saktam ahaitukam atattvarthavat alpam cha tat tamasam udahritam",
+      "explanation": "Knowledge clinging to one limited effect without reason is tamasic."
+    },
+    {
+      "shloka_number": 23,
+      "sanskrit": "नियतं सङ्गरहितमरागद्वेषतः कृतम् । अफलप्रेप्सुना कर्म यत्तत्सात्त्विकमुच्यते ॥",
+      "transliteration": "niyatam sanga rahitam araga dveshatah kritam aphala prepsuna karma yat tat sattvikam uchyate",
+      "explanation": "Action done as duty without attachment or desire for fruit is sattvic."
+    },
+    {
+      "shloka_number": 24,
+      "sanskrit": "यत्तु कामेप्सुना कर्म साहंकारेण वा पुनः । क्रियते बहुलायासं तद्राजसमुदाहृतम् ॥",
+      "transliteration": "yat tu kama ipsuna karma saha ahankarena va punah kriyate bahula ayasam tat rajasam udahritam",
+      "explanation": "Action performed with desire and ego, with great effort, is rajasic."
+    },
+    {
+      "shloka_number": 25,
+      "sanskrit": "अनुबन्धं क्षयं हिंसामनपेक्ष्य च पौरुषम् । मोहादारभ्यते कर्म यत्तत्तामसमुच्यते ॥",
+      "transliteration": "anubandham kshayam himsam anapekshya cha paurusham mohat arabhyate karma yat tat tamasam uchyate",
+      "explanation": "Action undertaken in delusion, without considering consequences, is tamasic."
+    },
+    {
+      "shloka_number": 26,
+      "sanskrit": "मुक्तसङ्गोऽनहंवादी धृत्युत्साहसमन्वितः । सिद्ध्यसिद्ध्योर्निर्विकारः कर्ता सात्त्विक उच्यते ॥",
+      "transliteration": "mukta sango anaham vadi dhriti utsaha samanvitah siddhi asiddhyor nirvikarah karta sattvika uchyate",
+      "explanation": "The doer free from attachment and ego, steady in success and failure, is sattvic."
+    },
+    {
+      "shloka_number": 27,
+      "sanskrit": "रागी कर्मफलप्रेप्सुर्लुब्धो हिंसात्मकोऽशुचिः । हर्षशोकान्वितः कर्ता राजसः परिकीर्तितः ॥",
+      "transliteration": "ragi karma phala prepsur lubdho himsatmako ashuchih harsha shoka anvitah karta rajasah parikirtitah",
+      "explanation": "The doer attached to results, greedy, violent, and swayed by joy and sorrow is rajasic."
+    },
+    {
+      "shloka_number": 28,
+      "sanskrit": "अयुक्तः प्राकृतः स्तब्धः शठो नैष्कृतिकोऽलसः । विषादी दीर्घसूत्री च कर्ता तामस उच्यते ॥",
+      "transliteration": "ayuktah prakritah stabdhah shatho naishkritiko alasah vishadi dirgha sutri cha karta tamasa uchyate",
+      "explanation": "The undisciplined, lazy, deceitful, and procrastinating doer is tamasic."
+    },
+    {
+      "shloka_number": 29,
+      "sanskrit": "बुद्धेर्भेदं धृतेश्चैव गुणतस्त्रिविधं शृणु । प्रोच्यमानमशेषेण पृथक्त्वेन धनञ्जय ॥",
+      "transliteration": "buddher bhedam dhrites cha eva gunatah trividham shrinu prochyamanam asheshena prithaktvena dhananjaya",
+      "explanation": "Now hear the threefold distinction of intellect and determination according to the gunas."
+    },
+    {
+      "shloka_number": 30,
+      "sanskrit": "प्रवृत्तिं च निवृत्तिं च कार्याकार्ये भयाभये । बन्धं मोक्षं च या वेत्ति बुद्धिः सा पार्थ सात्त्विकी ॥",
+      "transliteration": "pravrittim cha nivrittim cha karya akarye bhaya abhaye bandham moksham cha ya vetti buddhih sa partha sattviki",
+      "explanation": "That intellect which knows right and wrong action, fear and fearlessness, bondage and liberation is sattvic."
+    },
+    {
+      "shloka_number": 31,
+      "sanskrit": "यया धर्ममधर्मं च कार्यं चाकार्यमेव च । अयथावत्प्रजानाति बुद्धिः सा पार्थ राजसी ॥",
+      "transliteration": "yaya dharmam adharmam cha karyam cha akaryam eva cha ayathavat prajanati buddhih sa partha rajasi",
+      "explanation": "That intellect which incorrectly understands dharma and adharma, right and wrong action, is rajasic."
+    },
+    {
+      "shloka_number": 32,
+      "sanskrit": "अधर्मं धर्ममिति या मन्यते तमसावृता । सर्वार्थान्विपरीतांश्च बुद्धिः सा पार्थ तामसी ॥",
+      "transliteration": "adharmam dharmam iti ya manyate tamasa avruta sarvarthan viparitan cha buddhih sa partha tamasi",
+      "explanation": "That intellect which perceives adharma as dharma, enveloped in darkness, is tamasic."
+    },
+    {
+      "shloka_number": 33,
+      "sanskrit": "धृत्या यया धारयते मनःप्राणेन्द्रियक्रियाः । योगेनाव्यभिचारिण्या धृतिः सा पार्थ सात्त्विकी ॥",
+      "transliteration": "dhritya yaya dharayate manah prana indriya kriyah yogena avyabhicharinya dhritih sa partha sattviki",
+      "explanation": "That determination by which one controls mind, life-force, and senses through yoga is sattvic."
+    },
+    {
+      "shloka_number": 34,
+      "sanskrit": "यया तु धर्मकामार्थान्धृत्या धारयतेऽर्जुन । प्रसङ्गेन फलाकाङ्क्षी धृतिः सा पार्थ राजसी ॥",
+      "transliteration": "yaya tu dharma kama arthan dhritya dharayate arjuna prasangena phala akankshi dhritih sa partha rajasi",
+      "explanation": "That determination clinging to duty, pleasure, and wealth with attachment to results is rajasic."
+    },
+    {
+      "shloka_number": 35,
+      "sanskrit": "यया स्वप्नं भयं शोकं विषादं मदमेव च । न विमुञ्चति दुर्मेधा धृतिः सा पार्थ तामसी ॥",
+      "transliteration": "yaya svapnam bhayam shokam vishadam madam eva cha na vimunchati durmedha dhritih sa partha tamasi",
+      "explanation": "That determination which does not give up fear, grief, and delusion is tamasic."
+    },
+    {
+      "shloka_number": 36,
+      "sanskrit": "सुखं त्विदानीं त्रिविधं शृणु मे भरतर्षभ । अभ्यासाद्रमते यत्र दुःखान्तं च निगच्छति ॥",
+      "transliteration": "sukham tu idanim trividham shrinu me bharatarshabha abhyasat ramate yatra duhkha antam cha nigachchhati",
+      "explanation": "Now hear of the three kinds of happiness, by which one gradually ends suffering."
+    },
+    {
+      "shloka_number": 37,
+      "sanskrit": "यत्तदग्रे विषमिव परिणामेऽमृतोपमम् । तत्सुखं सात्त्विकं प्रोक्तमात्मबुद्धिप्रसादजम् ॥",
+      "transliteration": "yat tat agre visham iva pariname amrita upamam tat sukham sattvikam proktam atma buddhi prasadajam",
+      "explanation": "Happiness that seems like poison at first but becomes nectar in the end is sattvic."
+    },
+    {
+      "shloka_number": 38,
+      "sanskrit": "विषयेन्द्रियसंयोगाद्यत्तदग्रेऽमृतोपमम् । परिणामे विषमिव तत्सुखं राजसं स्मृतम् ॥",
+      "transliteration": "vishaya indriya samyogad yat tat agre amrita upamam pariname visham iva tat sukham rajasam smritam",
+      "explanation": "Happiness arising from sense contact, sweet at first but bitter later, is rajasic."
+    },
+    {
+      "shloka_number": 39,
+      "sanskrit": "यदग्रे चानुबन्धे च सुखं मोहनमात्मनः । निद्रालस्यप्रमादोत्थं तत्तामसमुदाहृतम् ॥",
+      "transliteration": "yat agre cha anubandhe cha sukham mohanam atmanah nidra alasya pramada uttham tat tamasam udahritam",
+      "explanation": "Happiness born of sleep, laziness, and delusion is tamasic."
+    },
+    {
+      "shloka_number": 40,
+      "sanskrit": "न तदस्ति पृथिव्यां वा दिवि देवेषु वा पुनः । सत्त्वं प्रकृतिजैर्मुक्तं यदेभिः स्यात्त्रिभिर्गुणैः ॥",
+      "transliteration": "na tat asti prithivyam va divi deveshu va punah sattvam prakriti jaih muktam yat ebhih syat tribhir gunaih",
+      "explanation": "There is no being anywhere free from the three gunas."
+    },
+    {
+      "shloka_number": 41,
+      "sanskrit": "ब्राह्मणक्षत्रियविशां शूद्राणां च परन्तप । कर्माणि प्रविभक्तानि स्वभावप्रभवैर्गुणैः ॥",
+      "transliteration": "brahmana kshatriya visham shudranam cha parantapa karmani pravibhaktani svabhava prabhavair gunaih",
+      "explanation": "The duties of the four varnas are divided according to qualities born of nature."
+    },
+    {
+      "shloka_number": 42,
+      "sanskrit": "शमो दमस्तपः शौचं क्षान्तिरार्जवमेव च । ज्ञानं विज्ञानमास्तिक्यं ब्रह्मकर्म स्वभावजम् ॥",
+      "transliteration": "shamo damah tapah shaucham kshantih arjavam eva cha jnanam vijnanam astikyam brahma karma svabhavajam",
+      "explanation": "Serenity, self-control, purity, knowledge, and faith are the natural duties of a Brahmana."
+    },
+    {
+      "shloka_number": 43,
+      "sanskrit": "शौर्यं तेजो धृतिर्दाक्ष्यं युद्धे चाप्यपलायनम् । दानमीश्वरभावश्च क्षात्रं कर्म स्वभावजम् ॥",
+      "transliteration": "shauryam tejo dhritih dakshyam yuddhe cha api apalayanam danam ishvara bhavah cha kshatram karma svabhavajam",
+      "explanation": "Valor, vigor, courage, and leadership are the duties of a Kshatriya."
+    },
+    {
+      "shloka_number": 44,
+      "sanskrit": "कृषिगौरक्ष्यवाणिज्यं वैश्यकर्म स्वभावजम् । परिचर्यात्मकं कर्म शूद्रस्यापि स्वभावजम् ॥",
+      "transliteration": "krishi go rakshya vanijyam vaishya karma svabhavajam paricharya atmakam karma shudrasya api svabhavajam",
+      "explanation": "Agriculture, cow protection, and trade are duties of Vaishya; service is the duty of Shudra."
+    },
+    {
+      "shloka_number": 45,
+      "sanskrit": "स्वे स्वे कर्मण्यभिरतः संसिद्धिं लभते नरः । स्वकर्मनिरतः सिद्धिं यथा विन्दति तच्छृणु ॥",
+      "transliteration": "sve sve karmani abhiratah samsiddhim labhate narah sva karma niratah siddhim yatha vindati tat shrinu",
+      "explanation": "By being devoted to one’s own duty, a person attains perfection."
+    },
+    {
+      "shloka_number": 46,
+      "sanskrit": "यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम् । स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः ॥",
+      "transliteration": "yatah pravrittir bhutanam yena sarvam idam tatam sva karmana tam abhyarchya siddhim vindati manavah",
+      "explanation": "By worshipping the Supreme through one’s duty, one attains perfection."
+    },
+    {
+      "shloka_number": 47,
+      "sanskrit": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात् । स्वभावनियतं कर्म कुर्वन्नाप्नोति किल्बिषम् ॥",
+      "transliteration": "shreyan sva dharmo vigunah para dharmat svanushthitat svabhava niyatam karma kurvan na apnoti kilbisham",
+      "explanation": "Better one’s own duty imperfectly done than another’s well performed."
+    },
+    {
+      "shloka_number": 48,
+      "sanskrit": "सहजं कर्म कौन्तेय सदोषमपि न त्यजेत् । सर्वारम्भा हि दोषेण धूमेनाग्निरिवावृताः ॥",
+      "transliteration": "sahajam karma kaunteya sa dosham api na tyajet sarva arambhah hi doshena dhumena agnir iva avritah",
+      "explanation": "One should not abandon natural duty, even if flawed, for all actions have defects."
+    },
+    {
+      "shloka_number": 49,
+      "sanskrit": "असक्तबुद्धिः सर्वत्र जितात्मा विगतस्पृहः । नैष्कर्म्यसिद्धिं परमां संन्यासेनाधिगच्छति ॥",
+      "transliteration": "asakta buddhih sarvatra jita atma vigata sprihah naishkarmya siddhim paramam sannyasena adhigachchhati",
+      "explanation": "With detached intellect and self-control, one attains perfection of actionlessness."
+    },
+    {
+      "shloka_number": 50,
+      "sanskrit": "सिद्धिं प्राप्तो यथा ब्रह्म तथाप्नोति निबोध मे । समासेनैव कौन्तेय निष्ठा ज्ञानस्य या परा ॥",
+      "transliteration": "siddhim prapto yatha brahma tatha apnoti nibodha me samasena eva kaunteya nishtha jnanasya ya para",
+      "explanation": "Now hear briefly how one who has attained perfection reaches Brahman."
+    },
+    {
+      "shloka_number": 51,
+      "sanskrit": "बुद्ध्या विशुद्धया युक्तो धृत्यात्मानं नियम्य च । शब्दादीन्विषयांस्त्यक्त्वा रागद्वेषौ व्युदस्य च ॥",
+      "transliteration": "buddhya vishuddhaya yukto dhritya atmanam niyamya cha shabdadin vishayan tyaktva raga dveshau vyudasya cha",
+      "explanation": "Endowed with purified intellect, controlling the self with firmness, abandoning sense objects and attachment."
+    },
+    {
+      "shloka_number": 52,
+      "sanskrit": "विविक्तसेवी लघ्वाशी यतवाक्कायमानसः । ध्यानयोगपरो नित्यं वैराग्यं समुपाश्रितः ॥",
+      "transliteration": "vivikta sevi laghu ashi yata vak kaya manasah dhyana yoga paro nityam vairagyam samupashritah",
+      "explanation": "Living in solitude, moderate in eating, controlling speech, body, and mind, devoted to meditation."
+    },
+    {
+      "shloka_number": 53,
+      "sanskrit": "अहंकारं बलं दर्पं कामं क्रोधं परिग्रहम् । विमुच्य निर्ममः शान्तो ब्रह्मभूयाय कल्पते ॥",
+      "transliteration": "ahankaram balam darpam kamam krodham parigraham vimuchya nirmamah shantah brahma bhuyaya kalpate",
+      "explanation": "Free from ego, pride, desire, anger, and possessiveness, peaceful—one becomes fit for Brahman."
+    },
+    {
+      "shloka_number": 54,
+      "sanskrit": "ब्रह्मभूतः प्रसन्नात्मा न शोचति न काङ्क्षति । समः सर्वेषु भूतेषु मद्भक्तिं लभते पराम् ॥",
+      "transliteration": "brahma bhutah prasannatma na shochati na kankshati samah sarveshu bhuteshu mad bhaktim labhate param",
+      "explanation": "Established in Brahman, serene and free from sorrow and desire, one attains supreme devotion."
+    },
+    {
+      "shloka_number": 55,
+      "sanskrit": "भक्त्या मामभिजानाति यावान्यश्चास्मि तत्त्वतः । ततो मां तत्त्वतो ज्ञात्वा विशते तदनन्तरम् ॥",
+      "transliteration": "bhaktya mam abhijanati yavan yah cha asmi tattvatah tato mam tattvato jnatva vishate tad anantaram",
+      "explanation": "Through devotion one truly knows Me and then enters into Me."
+    },
+    {
+      "shloka_number": 56,
+      "sanskrit": "सर्वकर्माण्यपि सदा कुर्वाणो मद्व्यपाश्रयः । मत्प्रसादादवाप्नोति शाश्वतं पदमव्ययम् ॥",
+      "transliteration": "sarva karmani api sada kurvano mad vyapashrayah mat prasadat avapnoti shashvatam padam avyayam",
+      "explanation": "Performing all actions while taking refuge in Me, one attains the eternal abode by My grace."
+    },
+    {
+      "shloka_number": 57,
+      "sanskrit": "चेतसा सर्वकर्माणि मयि संन्यस्य मत्परः । बुद्धियोगमुपाश्रित्य मच्चित्तः सततं भव ॥",
+      "transliteration": "chetasa sarva karmani mayi sannyasya mat parah buddhi yogam upashritya mat chittah satatam bhava",
+      "explanation": "Mentally renounce all actions to Me and remain devoted through disciplined intellect."
+    },
+    {
+      "shloka_number": 58,
+      "sanskrit": "मच्चित्तः सर्वदुर्गाणि मत्प्रसादात्तरिष्यसि । अथ चेत्त्वमहंकारान्न श्रोष्यसि विनङ्क्ष्यसि ॥",
+      "transliteration": "mat chittah sarva durgani mat prasadat tarishyasi atha chet tvam ahankarat na shroshyasi vinankshyasi",
+      "explanation": "With mind fixed on Me, you will overcome all obstacles; if driven by ego, you will perish."
+    },
+    {
+      "shloka_number": 59,
+      "sanskrit": "यदहंकारमाश्रित्य न योत्स्य इति मन्यसे । मिथ्यैष व्यवसायस्ते प्रकृतिस्त्वां नियोक्ष्यति ॥",
+      "transliteration": "yad ahankaram ashritya na yotsye iti manyase mithya esha vyavasayah te prakritih tvam niyokshyati",
+      "explanation": "If out of ego you think 'I will not fight,' your resolve is vain; nature will compel you."
+    },
+    {
+      "shloka_number": 60,
+      "sanskrit": "स्वभावजेन कौन्तेय निबद्धः स्वेन कर्मणा । कर्तुं नेच्छसि यन्मोहात्करिष्यस्यवशोऽपि तत् ॥",
+      "transliteration": "svabhava jena kaunteya nibaddhah svena karmana kartum na icchasi yat mohat karishyasi avasho api tat",
+      "explanation": "Bound by your own nature, you will act according to it even against your will."
+    },
+    {
+      "shloka_number": 61,
+      "sanskrit": "ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति । भ्रामयन्सर्वभूतानि यन्त्रारूढानि मायया ॥",
+      "transliteration": "ishvarah sarva bhutanam hrid deshe arjuna tishthati bhramayan sarva bhutani yantra arudhani mayaya",
+      "explanation": "The Lord dwells in the hearts of all beings, directing them as if mounted on a machine."
+    },
+    {
+      "shloka_number": 62,
+      "sanskrit": "तमेव शरणं गच्छ सर्वभावेन भारत । तत्प्रसादात्परां शान्तिं स्थानं प्राप्स्यसि शाश्वतम् ॥",
+      "transliteration": "tam eva sharanam gachchha sarva bhavena bharata tat prasadat param shantim sthanam prapsyasi shashvatam",
+      "explanation": "Take refuge in Him alone; by His grace you shall attain supreme peace."
+    },
+    {
+      "shloka_number": 63,
+      "sanskrit": "इति ते ज्ञानमाख्यातं गुह्याद्गुह्यतरं मया । विमृश्यैतदशेषेण यथेच्छसि तथा कुरु ॥",
+      "transliteration": "iti te jnanam akhyatam guhyat guhyataram maya vimrishya etat asheshena yatha icchasi tatha kuru",
+      "explanation": "Thus I have revealed the most secret knowledge; reflect fully and act as you choose."
+    },
+    {
+      "shloka_number": 64,
+      "sanskrit": "सर्वगुह्यतमं भूयः शृणु मे परमं वचः । इष्टोऽसि मे दृढमिति ततो वक्ष्यामि ते हितम् ॥",
+      "transliteration": "sarva guhyatamam bhuyah shrinu me paramam vachah ishtah asi me dridham iti tato vakshyami te hitam",
+      "explanation": "Hear again My supreme word, the most secret of all, for you are dear to Me."
+    },
+    {
+      "shloka_number": 65,
+      "sanskrit": "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु । मामेवैष्यसि सत्यं ते प्रतिजाने प्रियोऽसि मे ॥",
+      "transliteration": "man mana bhava mad bhakto mad yaji mam namaskuru mam eva eshyasi satyam te pratijane priyo asi me",
+      "explanation": "Fix your mind on Me, be devoted to Me, worship Me; you shall surely come to Me."
+    },
+    {
+      "shloka_number": 66,
+      "sanskrit": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज । अहं त्वां सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः ॥",
+      "transliteration": "sarva dharman parityajya mam ekam sharanam vraja aham tvam sarva papebhyo mokshayishyami ma shuchah",
+      "explanation": "Abandon all duties and take refuge in Me alone; I shall liberate you from all sins—do not grieve."
+    },
+    {
+      "shloka_number": 67,
+      "sanskrit": "इदं ते नातपस्काय नाभक्ताय कदाचन । न चाशुश्रूषवे वाच्यं न च मां योऽभ्यसूयति ॥",
+      "transliteration": "idam te na atapaskaya na abhaktaya kadachana na cha ashrushrave vacyam na cha mam yah abhyasuyati",
+      "explanation": "This teaching should not be given to one without austerity, devotion, or respect."
+    },
+    {
+      "shloka_number": 68,
+      "sanskrit": "य इदं परमं गुह्यं मद्भक्तेष्वभिधास्यति । भक्तिं मयि परां कृत्वा मामेवैष्यत्यसंशयः ॥",
+      "transliteration": "yah idam paramam guhyam mad bhakteshu abhidhasyati bhaktim mayi param kritva mam eva eshyati asamshayah",
+      "explanation": "One who teaches this supreme secret to devotees attains Me without doubt."
+    },
+    {
+      "shloka_number": 69,
+      "sanskrit": "न च तस्मान्मनुष्येषु कश्चिन्मे प्रियकृत्तमः । भविता न च मे तस्मादन्यः प्रियतरो भुवि ॥",
+      "transliteration": "na cha tasmat manushyeshu kashchin me priya krit tamah bhavita na cha me tasmat anyah priyataro bhuvi",
+      "explanation": "There is none more dear to Me than one who spreads this teaching."
+    },
+    {
+      "shloka_number": 70,
+      "sanskrit": "अध्येष्यते च य इमं धर्म्यं संवादमावयोः । ज्ञानयज्ञेन तेनाहमिष्टः स्यामिति मे मतिः ॥",
+      "transliteration": "adhyeshyate cha yah imam dharmyam samvadam avayoh jnana yajnena tena aham ishtah syam iti me matih",
+      "explanation": "One who studies this sacred dialogue worships Me through knowledge."
+    },
+    {
+      "shloka_number": 71,
+      "sanskrit": "श्रद्धावाननसूयश्च शृणुयादपि यो नरः । सोऽपि मुक्तः शुभान्लोकान्प्राप्नुयात्पुण्यकर्मणाम् ॥",
+      "transliteration": "shraddhavan anasuyash cha shrunuyat api yo narah sa api muktah shubhan lokan prapnuyat punya karmanam",
+      "explanation": "Even one who hears this with faith and without envy attains auspicious realms."
+    },
+    {
+      "shloka_number": 72,
+      "sanskrit": "कच्चिदेतच्छ्रुतं पार्थ त्वयैकाग्रेण चेतसा । कच्चिदज्ञानसम्मोहः प्रनष्टस्ते धनञ्जय ॥",
+      "transliteration": "kachchid etat shrutam partha tvaya ekagrena chetasa kachchid ajnana sammohah pranashthah te dhananjaya",
+      "explanation": "Krishna asks: Have you heard this with focused mind? Has your delusion born of ignorance been destroyed?"
+    },
+    {
+      "shloka_number": 73,
+      "sanskrit": "अर्जुन उवाच । नष्टो मोहः स्मृतिर्लब्धा त्वत्प्रसादान्मयाच्युत । स्थितोऽस्मि गतसन्देहः करिष्ये वचनं तव ॥",
+      "transliteration": "arjuna uvacha nashto mohah smritih labdha tvat prasadat maya achyuta sthito asmi gata sandehah karishye vachanam tava",
+      "explanation": "Arjuna said: My delusion is destroyed, memory restored by Your grace. I stand firm and will act according to Your word."
+    },
+    {
+      "shloka_number": 74,
+      "sanskrit": "संजय उवाच । इत्यहं वासुदेवस्य पार्थस्य च महात्मनः । संवादमिममश्रौषमद्भुतं रोमहर्षणम् ॥",
+      "transliteration": "sanjaya uvacha iti aham vasudevasya parthasya cha mahatmanah samvadam imam ashrausham adbhutam romaharshanam",
+      "explanation": "Sanjaya said: Thus I heard this wondrous and thrilling dialogue between Krishna and Arjuna."
+    },
+    {
+      "shloka_number": 75,
+      "sanskrit": "व्यासप्रसादाच्छ्रुतवानेतद्गुह्यमहं परम् । योगं योगेश्वरात्कृष्णात्साक्षात्कथयतः स्वयम् ॥",
+      "transliteration": "vyasa prasadat shrutavan etat guhyam aham param yogam yogeshvarat krishnat sakshat kathayatah svayam",
+      "explanation": "By Vyasa’s grace, I heard this supreme and secret yoga directly from Krishna."
+    },
+    {
+      "shloka_number": 76,
+      "sanskrit": "राजन्संस्मृत्य संस्मृत्य संवादमिममद्भुतम् । केशवार्जुनयोः पुण्यं हृष्यामि च मुहुर्मुहुः ॥",
+      "transliteration": "rajan samsmritya samsmritya samvadam imam adbhutam keshava arjunayoh punyam hrishyami cha muhur muhuh",
+      "explanation": "O King, remembering again and again this sacred dialogue, I rejoice repeatedly."
+    },
+    {
+      "shloka_number": 77,
+      "sanskrit": "तच्च संस्मृत्य संस्मृत्य रूपमत्यद्भुतं हरेः । विस्मयो मे महान्राजन्हृष्यामि च पुनः पुनः ॥",
+      "transliteration": "tat cha samsmritya samsmritya rupam ati adbhutam hareh vismayo me mahan rajan hrishyami cha punah punah",
+      "explanation": "Recalling the wondrous form of the Lord, great amazement overwhelms me again and again."
+    },
+    {
+      "shloka_number": 78,
+      "sanskrit": "यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः । तत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम ॥",
+      "transliteration": "yatra yogeshvarah krishno yatra partho dhanur dharah tatra shrir vijayo bhutih dhruva nitih matir mama",
+      "explanation": "Wherever Krishna, the Lord of Yoga, and Arjuna, the archer, stand together, there surely are prosperity, victory, power, and righteousness."
+    }
+  ]
+}

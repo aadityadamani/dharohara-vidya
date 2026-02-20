@@ -1,0 +1,288 @@
+{
+  "chapter_number": 6,
+  "chapter_title": "Dhyana Yoga",
+  "shlokas": [
+    {
+      "shloka_number": 1,
+      "sanskrit": "श्रीभगवानुवाच । अनाश्रितः कर्मफलं कार्यं कर्म करोति यः । स संन्यासी च योगी च न निरग्निर्न चाक्रियः ॥",
+      "transliteration": "shri bhagavan uvacha anashritah karma phalam karyam karma karoti yah sa sannyasi cha yogi cha na niragnir na chakriyah",
+      "explanation": "The Lord said: One who performs duty without depending on its fruits is a true renunciate and yogi, not one who merely abandons action."
+    },
+    {
+      "shloka_number": 2,
+      "sanskrit": "यं संन्यासमिति प्राहुर्योगं तं विद्धि पाण्डव । न ह्यसंन्यस्तसङ्कल्पो योगी भवति कश्चन ॥",
+      "transliteration": "yam sannyasam iti prahur yogam tam viddhi pandava na hi asannyasta sankalpo yogi bhavati kashchana",
+      "explanation": "What is called renunciation is the same as yoga; one cannot be a yogi without renouncing selfish desires."
+    },
+    {
+      "shloka_number": 3,
+      "sanskrit": "आरुरुक्षोर्मुनेर्योगं कर्म कारणमुच्यते । योगारूढस्य तस्यैव शमः कारणमुच्यते ॥",
+      "transliteration": "arurukshor muner yogam karma karanam uchyate yoga arudhasya tasya eva shamah karanam uchyate",
+      "explanation": "For one aspiring to yoga, action is the means; for one established in yoga, tranquility is the means."
+    },
+    {
+      "shloka_number": 4,
+      "sanskrit": "यदा हि नेन्द्रियार्थेषु न कर्मस्वनुषज्जते । सर्वसङ्कल्पसंन्यासी योगारूढस्तदोच्यते ॥",
+      "transliteration": "yada hi na indriya artheshu na karmasu anushajjate sarva sankalpa sannyasi yoga arudhah tada uchyate",
+      "explanation": "When one is detached from sense objects and actions, having renounced desires, he is established in yoga."
+    },
+    {
+      "shloka_number": 5,
+      "sanskrit": "उद्धरेदात्मनाऽत्मानं नात्मानमवसादयेत् । आत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥",
+      "transliteration": "uddhared atmana atmanam na atmanam avasadayet atma eva hi atmano bandhur atma eva ripur atmanah",
+      "explanation": "Let one uplift oneself by the Self; the Self alone is friend and enemy of oneself."
+    },
+    {
+      "shloka_number": 6,
+      "sanskrit": "बन्धुरात्माऽत्मनस्तस्य येनात्मैवात्मना जितः । अनात्मनस्तु शत्रुत्वे वर्तेतात्मैव शत्रुवत् ॥",
+      "transliteration": "bandhur atma atmanas tasya yena atma eva atmana jitah anatmanas tu shatrutve varteta atma eva shatruvat",
+      "explanation": "For one who has conquered the mind, it is a friend; for one who has failed, it acts as an enemy."
+    },
+    {
+      "shloka_number": 7,
+      "sanskrit": "जितात्मनः प्रशान्तस्य परमात्मा समाहितः । शीतोष्णसुखदुःखेषु तथा मानापमानयोः ॥",
+      "transliteration": "jitatmanah prashantasya paramatma samahitah shitoshna sukha duhkheshu tatha mana apamanayoh",
+      "explanation": "The self-controlled person remains steady in heat and cold, pleasure and pain, honor and dishonor."
+    },
+    {
+      "shloka_number": 8,
+      "sanskrit": "ज्ञानविज्ञानतृप्तात्मा कूटस्थो विजितेन्द्रियः । युक्त इत्युच्यते योगी समलोष्टाश्मकाञ्चनः ॥",
+      "transliteration": "jnana vijnana tripta atma kootastho vijitendriyah yukta ity uchyate yogi sama loshta ashma kanchanah",
+      "explanation": "The yogi satisfied in knowledge sees a clod, stone, and gold alike."
+    },
+    {
+      "shloka_number": 9,
+      "sanskrit": "सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु । साधुष्वपि च पापेषु समबुद्धिर्विशिष्यते ॥",
+      "transliteration": "suhrin mitra arya udasina madhyastha dveshya bandhus hu sadhushu api cha papeshu sama buddhih vishishyate",
+      "explanation": "The yogi is impartial toward friend, enemy, neutral, sinner, and saint alike."
+    },
+    {
+      "shloka_number": 10,
+      "sanskrit": "योगी युञ्जीत सततमात्मानं रहसि स्थितः । एकाकी यतचित्तात्मा निराशीरपरिग्रहः ॥",
+      "transliteration": "yogi yunjita satatam atmanam rahasi sthitah ekaki yata chitta atma nirashir aparigrahah",
+      "explanation": "The yogi should constantly meditate in solitude, self-controlled and free from desires."
+    },
+    {
+    "shloka_number": 11,
+    "sanskrit": "शुचौ देशे प्रतिष्ठाप्य स्थिरमासनमात्मनः । नात्युच्छ्रितं नातिनीचं चैलाजिनकुशोत्तरम् ॥",
+    "transliteration": "shuchau deshe pratishthapya sthiram asanam atmanah na atyuchchritam na ati nicham chaila ajina kusha uttaram",
+    "explanation": "In a clean place, establish a firm seat, neither too high nor too low, covered with cloth, deer skin, and kusa grass."
+  },
+  {
+    "shloka_number": 12,
+    "sanskrit": "तत्रैकाग्रं मनः कृत्वा यतचित्तेन्द्रियक्रियः । उपविश्यासने युञ्ज्याद्योगमात्मविशुद्धये ॥",
+    "transliteration": "tatra ekagram manah kritva yata chitta indriya kriyah upavishya asane yunjyat yogam atma vishuddhaye",
+    "explanation": "Seated there, controlling mind and senses, one should practice yoga for self-purification."
+  },
+  {
+    "shloka_number": 13,
+    "sanskrit": "समं कायशिरोग्रीवं धारयन्नचलं स्थिरः । संप्रेक्ष्य नासिकाग्रं स्वं दिशश्चानवलोकयन् ॥",
+    "transliteration": "samam kaya shiro grivam dharayan achalam sthirah samprekshya nasika agram svam dishash cha anavalokayan",
+    "explanation": "Holding body, head, and neck erect and steady, gazing at the tip of the nose without looking around."
+  },
+  {
+    "shloka_number": 14,
+    "sanskrit": "प्रशान्तात्मा विगतभीर्ब्रह्मचारिव्रते स्थितः । मनः संयम्य मच्चित्तो युक्त आसीत मत्परः ॥",
+    "transliteration": "prashanta atma vigata bhir brahmachari vrate sthitah manah samyamya mat chittah yukta asita mat parah",
+    "explanation": "Peaceful, fearless, firm in celibacy, controlling the mind and thinking of Me, the yogi should sit devoted."
+  },
+  {
+    "shloka_number": 15,
+    "sanskrit": "युञ्जन्नेवं सदात्मानं योगी नियतमानसः । शान्तिं निर्वाणपरमां मत्संस्थामधिगच्छति ॥",
+    "transliteration": "yunjan evam sada atmanam yogi niyata manasah shantim nirvana paramam mat samstham adhigachchhati",
+    "explanation": "Thus practicing yoga, the disciplined yogi attains supreme peace abiding in Me."
+  },
+  {
+    "shloka_number": 16,
+    "sanskrit": "नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः । न चाति स्वप्नशीलस्य जाग्रतो नैव चार्जुन ॥",
+    "transliteration": "na atyashnatas tu yogo asti na cha eka antam anashnatah na cha ati svapna shilasya jagratah na eva cha arjuna",
+    "explanation": "Yoga is not for one who overeats or fasts excessively, nor for one who sleeps too much or too little."
+  },
+  {
+    "shloka_number": 17,
+    "sanskrit": "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु । युक्तस्वप्नावबोधस्य योगो भवति दुःखहा ॥",
+    "transliteration": "yukta ahara viharasya yukta cheshtasya karmasu yukta svapna avabodhasya yogo bhavati duhkha ha",
+    "explanation": "For one balanced in eating, recreation, work, and sleep, yoga destroys sorrow."
+  },
+  {
+    "shloka_number": 18,
+    "sanskrit": "यदा विनियतं चित्तमात्मन्येवावतिष्ठते । निःस्पृहः सर्वकामेभ्यो युक्त इत्युच्यते तदा ॥",
+    "transliteration": "yada viniyatam chittam atmani eva avatisthate nihsprihah sarva kamebhyo yukta iti uchyate tada",
+    "explanation": "When the disciplined mind rests in the Self, free from desires, one is said to be established in yoga."
+  },
+  {
+    "shloka_number": 19,
+    "sanskrit": "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता । योगिनो यतचित्तस्य युञ्जतो योगमात्मनः ॥",
+    "transliteration": "yatha dipo nivata sthah na ingate sa upama smrita yogino yata chittasya yunjato yogam atmanah",
+    "explanation": "Like a lamp in a windless place does not flicker, so is the disciplined mind of a yogi."
+  },
+  {
+    "shloka_number": 20,
+    "sanskrit": "यत्रोपरमते चित्तं निरुद्धं योगसेवया । यत्र चैवात्मनात्मानं पश्यन्नात्मनि तुष्यति ॥",
+    "transliteration": "yatra uparamate chittam niruddham yoga sevaya yatra cha eva atmana atmanam pashyan atmani tushyati",
+    "explanation": "When the mind is stilled by yoga, one experiences the Self and rejoices within."
+  },
+  {
+    "shloka_number": 21,
+    "sanskrit": "सुखमात्यन्तिकं यत्तद्बुद्धिग्राह्यमतीन्द्रियम् । वेत्ति यत्र न चैवायं स्थितश्चलति तत्त्वतः ॥",
+    "transliteration": "sukham atyantikam yat tat buddhi grahyam atindriyam vetti yatra na cha eva ayam sthitah chalati tattvatah",
+    "explanation": "He experiences supreme joy beyond the senses and remains steady in truth."
+  },
+  {
+    "shloka_number": 22,
+    "sanskrit": "यं लब्ध्वा चापरं लाभं मन्यते नाधिकं ततः । यस्मिन्स्थितो न दुःखेन गुरुणापि विचाल्यते ॥",
+    "transliteration": "yam labdhva cha aparam labham manyate na adhikam tatah yasmin sthito na duhkhen guruna api vichalyate",
+    "explanation": "Having attained this, no greater gain exists; established in it, one is unmoved even by great sorrow."
+  },
+  {
+    "shloka_number": 23,
+    "sanskrit": "तं विद्यात्दुःखसंयोगवियोगं योगसंज्ञितम् । स निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा ॥",
+    "transliteration": "tam vidyat duhkha samyoga viyogam yoga samjnitam sa nishchayena yoktavyo yogo anirvinna chetasa",
+    "explanation": "Know yoga as disconnection from suffering; it must be practiced with determination."
+  },
+  {
+    "shloka_number": 24,
+    "sanskrit": "सङ्कल्पप्रभवान्कामांस्त्यक्त्वा सर्वानशेषतः । मनसैवेन्द्रियग्रामं विनियम्य समन्ततः ॥",
+    "transliteration": "sankalpa prabhavan kaman tyaktva sarvan asheshatah manasa eva indriya gramam viniyamya samantatah",
+    "explanation": "Abandon all desires born of imagination and control the senses through the mind."
+  },
+  {
+    "shloka_number": 25,
+    "sanskrit": "शनैः शनैरुपरमेद्बुद्ध्या धृतिगृहीतया । आत्मसंस्थं मनः कृत्वा न किञ्चिदपि चिन्तयेत् ॥",
+    "transliteration": "shanaih shanaih uparamed buddhya dhriti grihitaya atma samstham manah kritva na kinchid api chintayet",
+    "explanation": "Gradually withdraw the mind with firm intellect and fix it on the Self."
+  },
+  {
+    "shloka_number": 26,
+    "sanskrit": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् । ततस्ततो नियम्यैतदात्मन्येव वशं नयेत् ॥",
+    "transliteration": "yato yato nishcharati manah chanchalam asthiram tatas tato niyamya etad atmani eva vasham nayet",
+    "explanation": "Whenever the restless mind wanders, bring it back under control to the Self."
+  },
+  {
+    "shloka_number": 27,
+    "sanskrit": "प्रशान्तमनसं ह्येनं योगिनं सुखमुत्तमम् । उपैति शान्तरजसं ब्रह्मभूतमकल्मषम् ॥",
+    "transliteration": "prashanta manasam hi enam yoginam sukham uttamam upaiti shanta rajasam brahma bhutam akalmasham",
+    "explanation": "The peaceful yogi free from passion attains supreme happiness and becomes one with Brahman."
+  },
+  {
+    "shloka_number": 28,
+    "sanskrit": "युञ्जन्नेवं सदात्मानं योगी विगतकल्मषः । सुखेन ब्रह्मसंस्पर्शमत्यन्तं सुखमश्नुते ॥",
+    "transliteration": "yunjan evam sada atmanam yogi vigata kalmashah sukhena brahma samsparsham atyantam sukham ashnute",
+    "explanation": "Constantly practicing yoga, the purified yogi enjoys infinite bliss in union with Brahman."
+  },
+  {
+    "shloka_number": 29,
+    "sanskrit": "सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि । ईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः ॥",
+    "transliteration": "sarva bhuta stham atmanam sarva bhutani cha atmani ikshate yoga yukta atma sarvatra sama darshanah",
+    "explanation": "The yogi sees the Self in all beings and all beings in the Self."
+  },
+  {
+    "shloka_number": 30,
+    "sanskrit": "यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति । तस्याहं न प्रणश्यामि स च मे न प्रणश्यति ॥",
+    "transliteration": "yo mam pashyati sarvatra sarvam cha mayi pashyati tasya aham na pranashyami sa cha me na pranashyati",
+    "explanation": "One who sees Me everywhere and everything in Me is never separated from Me."
+  },
+  {
+    "shloka_number": 31,
+    "sanskrit": "सर्वभूतस्थितं यो मां भजत्येकत्वमास्थितः । सर्वथा वर्तमानोऽपि स योगी मयि वर्तते ॥",
+    "transliteration": "sarva bhuta sthitam yo mam bhajati ekatvam asthitah sarvatha vartamano api sa yogi mayi vartate",
+    "explanation": "He who worships Me as dwelling in all beings lives in Me, whatever his life situation."
+  },
+  {
+    "shloka_number": 32,
+    "sanskrit": "आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन । सुखं वा यदि वा दुःखं स योगी परमो मतः ॥",
+    "transliteration": "atma aupamyena sarvatra samam pashyati yo arjuna sukham va yadi va duhkham sa yogi paramo matah",
+    "explanation": "One who sees others’ happiness and sorrow as his own is considered the highest yogi."
+  },
+  {
+    "shloka_number": 33,
+    "sanskrit": "अर्जुन उवाच । योऽयं योगस्त्वया प्रोक्तः साम्येन मधुसूदन । एतस्याहं न पश्यामि चञ्चलत्वात्स्थितिं स्थिराम् ॥",
+    "transliteration": "arjuna uvacha yo ayam yogah tvaya proktah samyena madhusudana etasya aham na pashyami chanchalatvat sthitim sthiram",
+    "explanation": "Arjuna said: I do not see how this yoga can be sustained due to the restless mind."
+  },
+  {
+    "shloka_number": 34,
+    "sanskrit": "चञ्चलं हि मनः कृष्ण प्रमाथि बलवद्दृढम् । तस्याहं निग्रहं मन्ये वायोरिव सुदुष्करम् ॥",
+    "transliteration": "chanchalam hi manah krishna pramathi balavad dridham tasya aham nigraham manye vayor iva sudushkaram",
+    "explanation": "The mind is restless, powerful, and difficult to control—like the wind."
+  },
+  {
+    "shloka_number": 35,
+    "sanskrit": "श्रीभगवानुवाच । असंशयं महाबाहो मनो दुर्निग्रहं चलम् । अभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ॥",
+    "transliteration": "shri bhagavan uvacha asamshayam mahabaho mano durnigraham chalam abhyasena tu kaunteya vairagyena cha grihyate",
+    "explanation": "The Lord said: The mind is difficult to control, but it can be restrained through practice and detachment."
+  },
+  {
+    "shloka_number": 36,
+    "sanskrit": "असंयतात्मना योगो दुष्प्राप इति मे मतिः । वश्यात्मना तु यतता शक्योऽवाप्तुमुपायतः ॥",
+    "transliteration": "asam yata atmana yogo dushprapa iti me matih vashya atmana tu yatata shakya avaptum upayatah",
+    "explanation": "Yoga is difficult for the uncontrolled, but possible for the self-disciplined."
+  },
+  {
+    "shloka_number": 37,
+    "sanskrit": "अर्जुन उवाच । अयतिः श्रद्धयोपेतो योगाच्चलितमानसः । अप्राप्य योगसंसिद्धिं कां गतिं कृष्ण गच्छति ॥",
+    "transliteration": "arjuna uvacha ayatih shraddhaya upeto yoga chchalita manasah aprapya yoga samsiddhim kam gatim krishna gachchhati",
+    "explanation": "Arjuna asked: What happens to one who fails in yoga despite faith?"
+  },
+  {
+    "shloka_number": 38,
+    "sanskrit": "कच्चिन्नोभयविभ्रष्टश्छिन्नाभ्रमिव नश्यति । अप्रतिष्ठो महाबाहो विमूढो ब्रह्मणः पथि ॥",
+    "transliteration": "kachchit na ubhaya vibhrashtah chhinna abhram iva nashyati apratishthah mahabaho vimudhah brahmanah pathi",
+    "explanation": "Does he perish like a cloud scattered, losing both worldly and spiritual paths?"
+  },
+  {
+    "shloka_number": 39,
+    "sanskrit": "एतन्मे संशयं कृष्ण छेत्तुमर्हस्यशेषतः । त्वदन्यः संशयस्यास्य छेत्ता न ह्युपपद्यते ॥",
+    "transliteration": "etan me samshayam krishna chettum arhasi asheshatah tvad anyah samshayasya asya chetta na hi upapadyate",
+    "explanation": "Arjuna requests Krishna to dispel this doubt completely."
+  },
+  {
+    "shloka_number": 40,
+    "sanskrit": "श्रीभगवानुवाच । पार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते । न हि कल्याणकृत्कश्चिद्दुर्गतिं तात गच्छति ॥",
+    "transliteration": "shri bhagavan uvacha partha na eva iha na amutra vinashah tasya vidyate na hi kalyana krit kashchid durgatim tata gachchhati",
+    "explanation": "The Lord said: One who strives for good never meets destruction."
+  },
+  {
+    "shloka_number": 41,
+    "sanskrit": "प्राप्य पुण्यकृतां लोकानुषित्वा शाश्वतीः समाः । शुचीनां श्रीमतां गेहे योगभ्रष्टोऽभिजायते ॥",
+    "transliteration": "prapya punya kritam lokan ushitva shashvatih samah shuchinam shrimatam gehe yoga bhrashtah abhijayate",
+    "explanation": "After enjoying heavenly realms, the failed yogi is born in a pure and prosperous family."
+  },
+  {
+    "shloka_number": 42,
+    "sanskrit": "अथवा योगिनामेव कुले भवति धीमताम् । एतद्धि दुर्लभतरं लोके जन्म यदीदृशम् ॥",
+    "transliteration": "athava yoginam eva kule bhavati dhimatam etat hi durlabhataram loke janma yad idrisham",
+    "explanation": "Or he is born into a family of wise yogis, which is rare."
+  },
+  {
+    "shloka_number": 43,
+    "sanskrit": "तत्र तं बुद्धिसंयोगं लभते पौर्वदेहिकम् । यतते च ततो भूयः संसिद्धौ कुरुनन्दन ॥",
+    "transliteration": "tatra tam buddhi samyogam labhate paurva dehikam yatate cha tato bhuyah samsiddhau kuru nandana",
+    "explanation": "He regains previous spiritual impressions and strives again for perfection."
+  },
+  {
+    "shloka_number": 44,
+    "sanskrit": "पूर्वाभ्यासेन तेनैव ह्रियते ह्यवशोऽपि सः । जिज्ञासुरपि योगस्य शब्दब्रह्मातिवर्तते ॥",
+    "transliteration": "purva abhyasena tena eva hriyate hi avashah api sah jijnasur api yogasya shabda brahma ativartate",
+    "explanation": "By past practice, he is drawn toward yoga and transcends scriptural ritualism."
+  },
+  {
+    "shloka_number": 45,
+    "sanskrit": "प्रयत्नाद्यतमानस्तु योगी संशुद्धकिल्बिषः । अनेकजन्मसंसिद्धस्ततो याति परां गतिम् ॥",
+    "transliteration": "prayatnat yatamanas tu yogi samshuddha kilbishah aneka janma samsiddhah tato yati param gatim",
+    "explanation": "With effort, purified of sin, the yogi perfected over many births attains the supreme goal."
+  },
+  {
+    "shloka_number": 46,
+    "sanskrit": "तपस्विभ्योऽधिको योगी ज्ञानिभ्योऽपि मतोऽधिकः । कर्मिभ्यश्चाधिको योगी तस्माद्योगी भवार्जुन ॥",
+    "transliteration": "tapasvibhyo adhiko yogi jnanibhyo api mato adhikah karmibhyah cha adhiko yogi tasmad yogi bhava arjuna",
+    "explanation": "The yogi is superior to ascetics, scholars, and ritualists; therefore become a yogi."
+  },
+  {
+    "shloka_number": 47,
+    "sanskrit": "योगिनामपि सर्वेषां मद्गतेनान्तरात्मना । श्रद्धावान्भजते यो मां स मे युक्ततमो मतः ॥",
+    "transliteration": "yoginam api sarvesham mad gatena antar atmana shraddhavan bhajate yo mam sa me yuktatamo matah",
+    "explanation": "Among all yogis, the one who worships Me with faith and devotion is the highest."
+  }
+  ]
+}
